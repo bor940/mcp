@@ -1,0 +1,1627 @@
+Script started on 2026-01-26 12:39:36+00:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="80" LINES="30"]
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ date
+[?2004lMon Jan 26 12:39:46 PM UTC 2026
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ whoami
+[?2004lbor
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ hst[K[Kostbnamectl
+[?2004lCommand 'hostbnamectl' not found, did you mean:
+  command 'hostnamectl' from deb systemd (255.4-1ubuntu8.12)
+Try: sudo apt install <deb name>
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ docker ps --forma 
+[?2004lunknown flag: --forma
+
+Usage:  docker ps [OPTIONS]
+
+Run 'docker ps --help' for more information
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ docker ps --forma [KT[Kt
+[?2004lflag needs an argument: --format
+
+Usage:  docker ps [OPTIONS]
+
+Run 'docker ps --help' for more information
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ docker ps --format"table[K[K[K[K[K[K "table{{.Nma[K[Kames}}\t{{.i[KImage}}\t{{.Status}} \t{{.Ports}}"
+[?2004lpermission denied while trying to connect to the docker API at unix:///var/run/docker.sock
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ docker compose ls 2>/dev/null || true
+[?2004l[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ top -b - [Kn 1 | head -n 20
+[?2004ltop - 12:42:41 up 14 min,  3 users,  load average: 0.08, 0.08, 0.07
+Tasks: 164 total,   1 running, 163 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  2.4 sy,  0.0 ni, 95.2 id,  0.0 wa,  0.0 hi,  2.4 si,  0.0 st 
+MiB Mem :  10984.3 total,   9802.5 free,    750.4 used,    719.2 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.  10233.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3987 bor       20   0   13204   6400   4224 R   9.1   0.1   0:00.02 top
+      1 root      20   0   22116  12836   9252 S   0.0   0.1   0:01.67 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.03 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_wo+
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      9 root      20   0       0      0      0 I   0.0   0.0   0:00.05 kworker+
+     10 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     11 root      20   0       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ vmstart 1 5
+[?2004lCommand 'vmstart' not found, did you mean:
+  command 'vmstat' from deb procps (2:4.0.4-4ubuntu3.2)
+Try: sudo apt install <deb name>
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ vmstart 1 5[1@s[1@u[1@d[1@ 
+[?2004lCommand 'sud' not found, but there are 15 similar ones.
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sud vmstart 1 5[1@o
+[?2004l[sudo] password for bor: 
+sudo: vmstart: command not found
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo vmstart 1 5[1P
+[?2004lprocs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 1  0      0 10021548  48844 690684    0    0   669    32 1837    1  1  3 96  0  0  0
+ 1  0      0 10021548  48844 690732    0    0     0     0 1847  210  0  2 98  0  0  0
+ 0  0      0 10021548  48844 690736    0    0     0     8 1814  206  0  2 98  0  0  0
+ 0  0      0 10021548  48844 690736    0    0     0     0 1774  161  0  2 98  0  0  0
+ 0  0      0 10021548  48844 690736    0    0     0    24 1710  110  0  2 98  0  0  0
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ nproc
+[?2004l4
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ car /proc/meminfo | head -n 20
+[?2004lCommand 'car' not found, but can be installed with:
+sudo apt install ucommon-utils
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ tp car /proc/meminfo | head -n 20[1P[1@t
+[?2004lMemTotal:       11247888 kB
+MemFree:        10032048 kB
+MemAvailable:   10478372 kB
+Buffers:           49740 kB
+Cached:           643104 kB
+SwapCached:            0 kB
+Active:           801180 kB
+Inactive:         166984 kB
+Active(anon):     314984 kB
+Inactive(anon):        0 kB
+Active(file):     486196 kB
+Inactive(file):   166984 kB
+Unevictable:       27316 kB
+Mlocked:           27316 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:                28 kB
+Writeback:             0 kB
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ cat /proc/meminfo | head -n 20[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kswaps
+[?2004lFilename				Type		Size		Used		Priority
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sysctl vm.swappiness vm.vfs_cache_pressure fs.file-max 2>/de v/null
+[?2004lvm.swappiness = 60
+vm.vfs_cache_pressure = 100
+fs.file-max = 9223372036854775807
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ ulimit -n
+[?2004l1024
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ swapon --show
+[?2004l[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sysctl vm.swappiness
+[?2004lvm.swappiness = 60
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo sysctl -w vm.swappiness=10
+[?2004l[sudo] password for bor: 
+vm.swappiness = 10
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [7mecho "vm.swappiness=10" | sudo tee /etc/sysctl.d/99-erp.conf[27m [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cecho "vm.swappiness=10" | sudo tee /etc/sysctl.d/99-erp.conf [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Kf
+[?2004lvm.swappiness=10
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [7msudo sysctl --system | tail -n 20[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo sysctl --system | tail -n 20
+[?2004l* Applying /etc/sysctl.d/99-sysctl.conf ...
+* Applying /etc/sysctl.conf ...
+kernel.apparmor_restrict_unprivileged_userns = 1
+net.core.default_qdisc = fq_codel
+kernel.printk = 4 4 1 7
+net.ipv6.conf.all.use_tempaddr = 2
+net.ipv6.conf.default.use_tempaddr = 2
+kernel.kptr_restrict = 1
+kernel.sysrq = 176
+vm.max_map_count = 1048576
+net.ipv4.conf.default.rp_filter = 2
+net.ipv4.conf.all.rp_filter = 2
+kernel.yama.ptrace_scope = 1
+vm.mmap_min_addr = 65536
+kernel.pid_max = 4194304
+vm.swappiness = 10
+fs.protected_fifos = 1
+fs.protected_hardlinks = 1
+fs.protected_regular = 2
+fs.protected_symlinks = 1
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [7msudo journalctl --disk-usage[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo journalctl --disk-usage
+[?2004lArchived and active journals take up 174.2M in the file system.
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [7mswapon --show[27m
+[7mcat /proc/swaps[27m[A]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ swapon --show
+cat /proc/swaps
+[?2004lFilename				Type		Size		Used		Priority
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ cat /proc/swaps[2Pswapon --show
+[?2004l[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ swapon --showcat /proc/swaps
+[?2004lFilename				Type		Size		Used		Priority
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo fallocate -l 2g /swapfile
+[?2004l[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo chmod 600 /swapfile
+[?2004l[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo mkswap /swapfile
+[?2004lSetting up swapspace version 1, size = 2 GiB (2147479552 bytes)
+no label, UUID=48a5bc69-0a61-4d03-962b-8f39e1aa8af8
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo swapon /swapfile
+[?2004l[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ swapon --show
+[?2004lNAME      TYPE SIZE USED PRIO
+/swapfile file   2G   0B   -2
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [7mecho '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cecho '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+[?2004l/swapfile none swap sw 0 0
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ lsblk -f
+[?2004lNAME FSTYPE FSVER LABEL UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
+loop0
+                                                                   0   100% /snap/core22/2216
+loop1
+                                                                   0   100% /snap/ngrok/340
+loop2
+                                                                   0   100% /snap/snapd/25935
+sda                                                                         
+├─sda1
+│                                                                           
+└─sda2
+     ext4   1.0         7569407c-8213-4daf-ab34-bbfcdf756de5     84G     9% /
+sr0                                                                         
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ df-ht[KT
+[?2004ldf-hT: command not found
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ df-hT -hT
+[?2004lFilesystem     Type   Size  Used Avail Use% Mounted on
+tmpfs          tmpfs  1.1G  1.3M  1.1G   1% /run
+/dev/sda2      ext4    98G  8.9G   84G  10% /
+tmpfs          tmpfs  5.4G     0  5.4G   0% /dev/shm
+tmpfs          tmpfs  5.0M     0  5.0M   0% /run/lock
+tmpfs          tmpfs  1.1G   12K  1.1G   1% /run/user/1000
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ MOUNT | [K[K[K[K[K[K[K[Kmount | column -t | head -n 30
+[?2004lsysfs                                  on  /sys                                                                                               type  sysfs        (rw,nosuid,nodev,noexec,relatime)
+proc                                   on  /proc                                                                                              type  proc         (rw,nosuid,nodev,noexec,relatime)
+udev                                   on  /dev                                                                                               type  devtmpfs     (rw,nosuid,relatime,size=5583048k,nr_inodes=1395762,mode=755,inode64)
+devpts                                 on  /dev/pts                                                                                           type  devpts       (rw,nosuid,noexec,relatime,gid=5,mode=620,ptmxmode=000)
+tmpfs                                  on  /run                                                                                               type  tmpfs        (rw,nosuid,nodev,noexec,relatime,size=1124792k,mode=755,inode64)
+/dev/sda2                              on  /                                                                                                  type  ext4         (rw,relatime)
+securityfs                             on  /sys/kernel/security                                                                               type  securityfs   (rw,nosuid,nodev,noexec,relatime)
+tmpfs                                  on  /dev/shm                                                                                           type  tmpfs        (rw,nosuid,nodev,inode64)
+tmpfs                                  on  /run/lock                                                                                          type  tmpfs        (rw,nosuid,nodev,noexec,relatime,size=5120k,inode64)
+cgroup2                                on  /sys/fs/cgroup                                                                                     type  cgroup2      (rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot)
+pstore                                 on  /sys/fs/pstore                                                                                     type  pstore       (rw,nosuid,nodev,noexec,relatime)
+bpf                                    on  /sys/fs/bpf                                                                                        type  bpf          (rw,nosuid,nodev,noexec,relatime,mode=700)
+systemd-1                              on  /proc/sys/fs/binfmt_misc                                                                           type  autofs       (rw,relatime,fd=32,pgrp=1,timeout=0,minproto=5,maxproto=5,direct,pipe_ino=3567)
+mqueue                                 on  /dev/mqueue                                                                                        type  mqueue       (rw,nosuid,nodev,noexec,relatime)
+hugetlbfs                              on  /dev/hugepages                                                                                     type  hugetlbfs    (rw,nosuid,nodev,relatime,pagesize=2M)
+debugfs                                on  /sys/kernel/debug                                                                                  type  debugfs      (rw,nosuid,nodev,noexec,relatime)
+tracefs                                on  /sys/kernel/tracing                                                                                type  tracefs      (rw,nosuid,nodev,noexec,relatime)
+configfs                               on  /sys/kernel/config                                                                                 type  configfs     (rw,nosuid,nodev,noexec,relatime)
+fusectl                                on  /sys/fs/fuse/connections                                                                           type  fusectl      (rw,nosuid,nodev,noexec,relatime)
+/var/lib/snapd/snaps/core22_2216.snap  on  /snap/core22/2216                                                                                  type  squashfs     (ro,nodev,relatime,errors=continue,threads=single,x-gdu.hide,x-gvfs-hide)
+/var/lib/snapd/snaps/ngrok_340.snap    on  /snap/ngrok/340                                                                                    type  squashfs     (ro,nodev,relatime,errors=continue,threads=single,x-gdu.hide,x-gvfs-hide)
+/var/lib/snapd/snaps/snapd_25935.snap  on  /snap/snapd/25935                                                                                  type  squashfs     (ro,nodev,relatime,errors=continue,threads=single,x-gdu.hide,x-gvfs-hide)
+binfmt_misc                            on  /proc/sys/fs/binfmt_misc                                                                           type  binfmt_misc  (rw,nosuid,nodev,noexec,relatime)
+overlay                                on  /var/lib/docker/rootfs/overlayfs/c3dfc9228d82ead0a3e96b142b3ed8b96cb802453e049b7c11311f6b15587d9f  type  overlay      (rw,relatime,lowerdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/28/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/20/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/19/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/18/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/17/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/16/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/14/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/13/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/12/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/11/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/10/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/9/fs,upperdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/29/fs,workdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/29/work,nouserxattr)
+overlay                                on  /var/lib/docker/rootfs/overlayfs/1cad559a658d3b831036c7a1a2c5d9363893f52059904ada1d5097d0fa70186b  type  overlay      (rw,relatime,lowerdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/30/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/27/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/26/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/25/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/24/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/23/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/22/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/21/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/15/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/8/fs,upperdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/31/fs,workdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/31/work,nouserxattr)
+nsfs                                   on  /run/docker/netns/bc5dda68c894                                                                     type  nsfs         (rw)
+nsfs                                   on  /run/docker/netns/93b077c88e8a                                                                     type  nsfs         (rw)
+tmpfs                                  on  /run/user/1000                                                                                     type  tmpfs        (rw,nosuid,nodev,relatime,size=1124788k,nr_inodes=281197,mode=700,uid=1000,gid=1000,inode64)
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ docker stats --no-stream
+[?2004lpermission denied while trying to connect to the docker API at unix:///var/run/docker.sock
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ docker stats --no-stream[1@s[1@u[C[1@d[1@o[1@ 
+[?2004lCONTAINER ID   NAME           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+1cad559a658d   odoo-dev       0.04%     231.1MiB / 10.73GiB   2.10%     3.54MB / 2.33MB   146MB / 0B        4
+c3dfc9228d82   postgres-dev   0.00%     83.9MiB / 10.73GiB    0.76%     2.29MB / 3.42MB   54.1MB / 4.54MB   11
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo docker stats --no-stream[1P --no-stream[1P --no-stream[1P --no-stream[1P --no-stream[1P --no-streamt --no-streamo --no-streamp --no-stream[1P--no-stream[C[1Pno-stream[1Pno-stream[1Po-stream[1P-stream[1Pstream[1Ptream[1Pream[1Peam[1Pam[1Pm[K <contenedor_odoo>
+[?2004lbash: syntax error near unexpected token `newline'
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo docker top <contenedor_odoo>[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kodoo18
+[?2004lError response from daemon: No such container: odoo18
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo docker top odoo18[K[K
+[?2004lError response from daemon: No such container: odoo
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo docker top odoo[K[K[K[K[K[K[K[Ktop odoo18[K[K[K[K[K[K[K[K[K[K[K logs --tail 50
+[?2004ldocker: 'docker logs' requires 1 argument
+
+Usage:  docker logs [OPTIONS] CONTAINER
+
+Run 'docker logs --help' for more information
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo docker logs --tail 50[1P[1P[1P[1P
+[?2004ldocker: 'docker logs' requires 1 argument
+
+Usage:  docker logs [OPTIONS] CONTAINER
+
+Run 'docker logs --help' for more information
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [7mdocker exec -it <contenedor_postgres> psql -U odoo -d postgr[27m[7me[27m[7ms -c "SELECT now();"[27m[Adocker exec -it <contenedor_postgres> psql -U odoo -d postgres -c "SELECT now();"
+[?2004lbash: contenedor_postgres: No such file or directory
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudi[Ko apt-get update
+[?2004l0% [Working]            Get:1 https://download.docker.com/linux/ubuntu noble InRelease [48.5 kB]
+0% [1 InRelease 15.9 kB/48.5 kB 33%] [Waiting for headers] [Waiting for headers                                                                               0% [Waiting for headers] [Waiting for headers]                                              Hit:2 http://security.ubuntu.com/ubuntu noble-security InRelease
+                                              0% [Waiting for headers]                        Hit:3 http://archive.ubuntu.com/ubuntu noble InRelease
+                        0% [Working]0% [Waiting for headers]                        Hit:4 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+0% [Waiting for headers]                        Get:5 https://download.docker.com/linux/ubuntu noble/test amd64 Packages [59.6 kB]
+0% [5 Packages 0 B/59.6 kB 0%] [Waiting for headers]                                                    0% [Waiting for headers]0% [5 Packages store 0 B] [Waiting for headers] [Waiting for headers]                                                                     0% [Waiting for headers] [Waiting for headers]                                              Get:6 https://download.docker.com/linux/ubuntu noble/stable amd64 Packages [42.8 kB]
+0% [6 Packages 15.9 kB/42.8 kB 37%] [Waiting for headers]                                                         0% [Waiting for headers]0% [6 Packages store 0 B] [Waiting for headers]                                               0% [Waiting for headers]                        Hit:7 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+                        0% [Working]0% [Working]0% [Working]100% [Working]              Fetched 151 kB in 1s (169 kB/s)
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 4%Reading package lists... 4%Reading package lists... 5%Reading package lists... 5%Reading package lists... 5%Reading package lists... 5%Reading package lists... 38%Reading package lists... 38%Reading package lists... 53%Reading package lists... 53%Reading package lists... 53%Reading package lists... 53%Reading package lists... 53%Reading package lists... 53%Reading package lists... 58%Reading package lists... 58%Reading package lists... 61%Reading package lists... 61%Reading package lists... 62%Reading package lists... 67%Reading package lists... 67%Reading package lists... 72%Reading package lists... 72%Reading package lists... 77%Reading package lists... 77%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 79%Reading package lists... 79%Reading package lists... 79%Reading package lists... 79%Reading package lists... 82%Reading package lists... 82%Reading package lists... 85%Reading package lists... 85%Reading package lists... 91%Reading package lists... 91%Reading package lists... 96%Reading package lists... 96%Reading package lists... 98%Reading package lists... 98%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo apt-get update[K[K[K[K[K[Kinstall -y sysstat
+[?2004lReading package lists... 0%Reading package lists... 100%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 0%Reading state information... Done
+sysstat is already the newest version (12.6.1-2).
+sysstat set to manually installed.
+0 upgraded, 0 newly installed, 0 to remove and 1 not upgraded.
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ iostat -xz 1 3
+[?2004lLinux 6.8.0-90-generic (UbuntuServer) 	01/26/2026 	_x86_64_	(4 CPU)
+
+avg-cpu:  %user   %nice %system %iowait  %steal   %idle
+       [34;1m    0.34[0m[34;1m    0.01[0m[34;1m    2.68[0m[34;1m    0.06[0m[34;22m    0.00[0m[31;1m   96.91[0m
+
+Device            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util
+[32;22mloop0        [0m[34;1m    0.02[0m[34;1m      0.30[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;1m    0.82[0m[34;1m    18.27[0m[34;22m    0.00[0m[34;22m      0.00[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;22m    0.00[0m[34;22m     0.00[0m[34;22m    0.00[0m[34;22m      0.00[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;22m    0.00[0m[34;22m     0.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;22m   0.00[0m
+[32;22mloop1        [0m[34;1m    0.01[0m[34;1m      0.04[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;1m    0.53[0m[34;1m     3.27[0m[34;22m    0.00[0m[34;22m      0.00[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;22m    0.00[0m[34;22m     0.00[0m[34;22m    0.00[0m[34;22m      0.00[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;22m    0.00[0m[34;22m     0.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;22m   0.00[0m
+[32;22mloop2        [0m[34;1m    0.02[0m[34;1m      0.47[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;1m    1.07[0m[34;1m    19.15[0m[34;22m    0.00[0m[34;22m      0.00[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;22m    0.00[0m[34;22m     0.00[0m[34;22m    0.00[0m[34;22m      0.00[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;22m    0.00[0m[34;22m     0.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;22m   0.00[0m
+[32;22mloop3        [0m[34;22m    0.00[0m[34;22m      0.00[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;22m    0.00[0m[34;1m     1.27[0m[34;22m    0.00[0m[34;22m      0.00[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;22m    0.00[0m[34;22m     0.00[0m[34;22m    0.00[0m[34;22m      0.00[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;22m    0.00[0m[34;22m     0.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;22m   0.00[0m
+[32;22msda          [0m[34;1m    5.45[0m[34;1m    266.14[0m[34;1m     1.83[0m[34;1m  25.11[0m[34;1m    0.83[0m[34;1m    48.82[0m[34;1m    1.45[0m[34;1m     49.97[0m[34;1m     1.34[0m[34;1m  48.15[0m[34;1m    1.81[0m[34;1m    34.58[0m[34;22m    0.00[0m[34;22m      0.00[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;22m    0.00[0m[34;22m     0.00[0m[34;1m    0.45[0m[34;1m    1.18[0m[34;1m    0.01[0m[34;1m   0.49[0m
+
+
+avg-cpu:  %user   %nice %system %iowait  %steal   %idle
+       [34;1m    0.52[0m[34;22m    0.00[0m[34;1m    6.74[0m[34;1m    0.26[0m[34;22m    0.00[0m[31;1m   92.49[0m
+
+Device            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util
+[32;22msda          [0m[34;22m    0.00[0m[34;22m      0.00[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;22m    0.00[0m[34;22m     0.00[0m[34;1m  189.00[0m[34;1m 119532.00[0m[34;1m     2.00[0m[34;1m   1.05[0m[34;1m    2.48[0m[34;1m   632.44[0m[34;22m    0.00[0m[34;22m      0.00[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;22m    0.00[0m[34;22m     0.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    0.47[0m[34;1m   7.60[0m
+
+
+avg-cpu:  %user   %nice %system %iowait  %steal   %idle
+       [34;1m    0.51[0m[34;22m    0.00[0m[34;1m    2.82[0m[34;22m    0.00[0m[34;22m    0.00[0m[31;1m   96.67[0m
+
+Device            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util
+[32;22msda          [0m[34;22m    0.00[0m[34;22m      0.00[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;22m    0.00[0m[34;22m     0.00[0m[34;1m   27.72[0m[34;1m    138.61[0m[34;1m     6.93[0m[34;1m  20.00[0m[34;1m    1.75[0m[34;1m     5.00[0m[34;22m    0.00[0m[34;22m      0.00[0m[34;22m     0.00[0m[34;22m   0.00[0m[34;22m    0.00[0m[34;22m     0.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    0.05[0m[34;1m   0.69[0m
+
+
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ iostat -xz 1 3[Kiostat -xz 1 3[1@p[C[1P[1@d[C[C[C[C[C[1P[1P[1P[1P[1P 3[1P3[K1 3
+[?2004lLinux 6.8.0-90-generic (UbuntuServer) 	01/26/2026 	_x86_64_	(4 CPU)
+
+01:31:00 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+01:31:01 PM[32;22m  1000[0m[32;22m      1670[0m[34;22m    0.00[0m[34;1m    1.98[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    1.98[0m[32;22m     0[0m[34;1m  sshd
+[0m01:31:01 PM[32;22m  1000[0m[32;22m     12324[0m[34;22m    0.00[0m[34;1m    0.99[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    0.99[0m[32;22m     3[0m[34;1m  pidstat
+[0m
+01:31:01 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+01:31:02 PM[32;22m     0[0m[32;22m       105[0m[34;22m    0.00[0m[34;1m    1.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    1.00[0m[32;22m     1[0m[34;1m  kworker/1:2-events
+[0m01:31:02 PM[32;22m     0[0m[32;22m       899[0m[34;22m    0.00[0m[34;1m    1.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    1.00[0m[32;22m     0[0m[34;1m  containerd
+[0m01:31:02 PM[32;22m   100[0m[32;22m      1259[0m[34;22m    0.00[0m[34;1m    1.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    1.00[0m[32;22m     3[0m[34;1m  odoo
+[0m01:31:02 PM[32;22m  1000[0m[32;22m      1670[0m[34;22m    0.00[0m[34;1m    2.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    2.00[0m[32;22m     0[0m[34;1m  sshd
+[0m
+01:31:02 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+01:31:03 PM[32;22m     0[0m[32;22m       899[0m[34;22m    0.00[0m[34;1m    1.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    1.00[0m[32;22m     0[0m[34;1m  containerd
+[0m01:31:03 PM[32;22m     0[0m[32;22m       928[0m[34;1m    1.00[0m[34;1m    2.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    3.00[0m[32;22m     1[0m[34;1m  dockerd
+[0m01:31:03 PM[32;22m     0[0m[32;22m      1214[0m[34;22m    0.00[0m[34;1m    1.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    1.00[0m[32;22m     1[0m[34;1m  containerd-shim
+[0m01:31:03 PM[32;22m   100[0m[32;22m      1259[0m[34;1m    1.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    1.00[0m[32;22m     3[0m[34;1m  odoo
+[0m01:31:03 PM[32;22m  1000[0m[32;22m      1670[0m[34;22m    0.00[0m[34;1m    1.00[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    1.00[0m[32;22m     2[0m[34;1m  sshd
+[0m
+Average:      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+Average:   [32;22m     0[0m[32;22m       105[0m[34;22m    0.00[0m[34;1m    0.33[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    0.33[0m[32;22m     -[0m[34;1m  kworker/1:2-events
+[0mAverage:   [32;22m     0[0m[32;22m       899[0m[34;22m    0.00[0m[34;1m    0.66[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    0.66[0m[32;22m     -[0m[34;1m  containerd
+[0mAverage:   [32;22m     0[0m[32;22m       928[0m[34;1m    0.33[0m[34;1m    0.66[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    1.00[0m[32;22m     -[0m[34;1m  dockerd
+[0mAverage:   [32;22m     0[0m[32;22m      1214[0m[34;22m    0.00[0m[34;1m    0.33[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    0.33[0m[32;22m     -[0m[34;1m  containerd-shim
+[0mAverage:   [32;22m   100[0m[32;22m      1259[0m[34;1m    0.33[0m[34;1m    0.33[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    0.66[0m[32;22m     -[0m[34;1m  odoo
+[0mAverage:   [32;22m  1000[0m[32;22m      1670[0m[34;22m    0.00[0m[34;1m    1.66[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    1.66[0m[32;22m     -[0m[34;1m  sshd
+[0mAverage:   [32;22m  1000[0m[32;22m     12324[0m[34;22m    0.00[0m[34;1m    0.33[0m[34;22m    0.00[0m[34;22m    0.00[0m[34;1m    0.33[0m[32;22m     -[0m[34;1m  pidstat
+[0m[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [7msudo journalctl -p warning --since "today" | tail -n 50[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo journalctl -p warning --since "today" | tail -n 50
+[?2004lJan 26 08:59:09 UbuntuServer kernel: APIC calibration not consistent with PM-Timer: 102ms instead of 100ms
+Jan 26 08:59:09 UbuntuServer kernel: TSC synchronization [CPU#0 -> CPU#1]:
+Jan 26 08:59:09 UbuntuServer kernel: Measured 163489 cycles TSC warp between CPUs, turning off TSC clock.
+Jan 26 08:59:09 UbuntuServer kernel: mtrr: your CPUs had inconsistent variable MTRR settings
+Jan 26 08:59:09 UbuntuServer kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Jan 26 08:59:09 UbuntuServer kernel: device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+Jan 26 08:59:09 UbuntuServer systemd[1]: Invalid DMI field header.
+Jan 26 08:59:10 UbuntuServer kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* vmwgfx seems to be running on an unsupported hypervisor.
+Jan 26 08:59:10 UbuntuServer kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* This configuration is likely broken.
+Jan 26 08:59:10 UbuntuServer kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* Please switch to a supported graphics device to avoid problems.
+Jan 26 08:59:13 UbuntuServer (cron)[1004]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Jan 26 08:59:18 UbuntuServer login[1016]: PAM unable to dlopen(pam_lastlog.so): /usr/lib/security/pam_lastlog.so: cannot open shared object file: No such file or directory
+Jan 26 08:59:18 UbuntuServer login[1016]: PAM adding faulty module: pam_lastlog.so
+Jan 26 09:09:57 UbuntuServer kernel: workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 4 times, consider switching to WQ_UNBOUND
+Jan 26 09:10:34 UbuntuServer kernel: workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 8 times, consider switching to WQ_UNBOUND
+Jan 26 09:10:41 UbuntuServer kernel: workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 16 times, consider switching to WQ_UNBOUND
+Jan 26 09:39:09 UbuntuServer kernel: workqueue: drain_vmap_area_work hogged CPU for >10000us 4 times, consider switching to WQ_UNBOUND
+-- Boot 0542b68605dd479aab8c88afb56df4af --
+Jan 26 12:28:46 UbuntuServer kernel: APIC calibration not consistent with PM-Timer: 142ms instead of 100ms
+Jan 26 12:28:46 UbuntuServer kernel: TSC synchronization [CPU#0 -> CPU#1]:
+Jan 26 12:28:46 UbuntuServer kernel: Measured 252827 cycles TSC warp between CPUs, turning off TSC clock.
+Jan 26 12:28:46 UbuntuServer kernel: mtrr: your CPUs had inconsistent variable MTRR settings
+Jan 26 12:28:46 UbuntuServer kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Jan 26 12:28:46 UbuntuServer kernel: device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+Jan 26 12:28:46 UbuntuServer systemd[1]: Invalid DMI field header.
+Jan 26 12:28:48 UbuntuServer kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* vmwgfx seems to be running on an unsupported hypervisor.
+Jan 26 12:28:48 UbuntuServer kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* This configuration is likely broken.
+Jan 26 12:28:48 UbuntuServer kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* Please switch to a supported graphics device to avoid problems.
+Jan 26 12:28:51 UbuntuServer (cron)[930]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Jan 26 12:28:52 UbuntuServer kernel: kauditd_printk_skb: 116 callbacks suppressed
+Jan 26 12:28:56 UbuntuServer login[942]: PAM unable to dlopen(pam_lastlog.so): /usr/lib/security/pam_lastlog.so: cannot open shared object file: No such file or directory
+Jan 26 12:28:56 UbuntuServer login[942]: PAM adding faulty module: pam_lastlog.so
+Jan 26 12:34:01 UbuntuServer kernel: workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 4 times, consider switching to WQ_UNBOUND
+Jan 26 12:41:36 UbuntuServer kernel: workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 8 times, consider switching to WQ_UNBOUND
+Jan 26 12:53:45 UbuntuServer kernel: workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 16 times, consider switching to WQ_UNBOUND
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [7msudo journalctl -u docker --since "today" | tail -n 50[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo journalctl -u docker --since "today" | tail -n 50
+[?2004lJan 26 08:59:16 UbuntuServer dockerd[1002]: time="2026-01-26T08:59:16.381441280Z" level=info msg="Loading containers: done."
+Jan 26 08:59:16 UbuntuServer dockerd[1002]: time="2026-01-26T08:59:16.406075823Z" level=info msg="Docker daemon" commit=f164e50 containerd-snapshotter=true storage-driver=overlayfs version=29.2.0-rc.2
+Jan 26 08:59:16 UbuntuServer dockerd[1002]: time="2026-01-26T08:59:16.406846481Z" level=info msg="Initializing buildkit"
+Jan 26 08:59:16 UbuntuServer dockerd[1002]: time="2026-01-26T08:59:16.461263722Z" level=info msg="Completed buildkit initialization"
+Jan 26 08:59:16 UbuntuServer dockerd[1002]: time="2026-01-26T08:59:16.490911565Z" level=info msg="Daemon has completed initialization"
+Jan 26 08:59:16 UbuntuServer dockerd[1002]: time="2026-01-26T08:59:16.491060165Z" level=info msg="API listen on /run/docker.sock"
+Jan 26 08:59:16 UbuntuServer systemd[1]: Started docker.service - Docker Application Container Engine.
+Jan 26 09:00:32 UbuntuServer dockerd[1002]: time="2026-01-26T09:00:32.315691314Z" level=error msg="[resolver] failed to query external DNS server" client-addr="udp:127.0.0.1:47474" dns-server="udp:127.0.0.53:53" error="read udp 127.0.0.1:47474->127.0.0.53:53: i/o timeout" question=";smtp.gmail.com.\tIN\t AAAA"
+Jan 26 09:00:32 UbuntuServer dockerd[1002]: time="2026-01-26T09:00:32.317389962Z" level=error msg="[resolver] failed to query external DNS server" client-addr="udp:127.0.0.1:52287" dns-server="udp:127.0.0.53:53" error="read udp 127.0.0.1:52287->127.0.0.53:53: i/o timeout" question=";smtp.gmail.com.\tIN\t A"
+Jan 26 09:41:47 UbuntuServer dockerd[1002]: time="2026-01-26T09:41:47.997365298Z" level=error msg="[resolver] failed to query external DNS server" client-addr="udp:127.0.0.1:38586" dns-server="udp:127.0.0.53:53" error="read udp 127.0.0.1:38586->127.0.0.53:53: i/o timeout" question=";imap.gmail.com.\tIN\t AAAA"
+Jan 26 09:41:47 UbuntuServer dockerd[1002]: time="2026-01-26T09:41:47.998025082Z" level=error msg="[resolver] failed to query external DNS server" client-addr="udp:127.0.0.1:36650" dns-server="udp:127.0.0.53:53" error="read udp 127.0.0.1:36650->127.0.0.53:53: i/o timeout" question=";imap.gmail.com.\tIN\t A"
+Jan 26 10:33:05 UbuntuServer systemd[1]: Stopping docker.service - Docker Application Container Engine...
+Jan 26 10:33:05 UbuntuServer dockerd[1002]: time="2026-01-26T10:33:05.414145572Z" level=info msg="Processing signal 'terminated'"
+Jan 26 10:33:05 UbuntuServer dockerd[1002]: time="2026-01-26T10:33:05.708842613Z" level=info msg="ignoring event" container=c3dfc9228d82ead0a3e96b142b3ed8b96cb802453e049b7c11311f6b15587d9f module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+Jan 26 10:33:05 UbuntuServer dockerd[1002]: time="2026-01-26T10:33:05.771665199Z" level=warning msg="ShouldRestart failed, container will not be restarted" container=c3dfc9228d82ead0a3e96b142b3ed8b96cb802453e049b7c11311f6b15587d9f daemonShuttingDown=true error="restart canceled" execDuration=1h33m49.971225684s exitStatus="{0 2026-01-26 10:33:05.660201332 +0000 UTC}" hasBeenManuallyStopped=false restartCount=0
+Jan 26 10:33:06 UbuntuServer dockerd[1002]: time="2026-01-26T10:33:06.976291070Z" level=info msg="ignoring event" container=1cad559a658d3b831036c7a1a2c5d9363893f52059904ada1d5097d0fa70186b module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+Jan 26 10:33:07 UbuntuServer dockerd[1002]: time="2026-01-26T10:33:07.008497067Z" level=warning msg="ShouldRestart failed, container will not be restarted" container=1cad559a658d3b831036c7a1a2c5d9363893f52059904ada1d5097d0fa70186b daemonShuttingDown=true error="restart canceled" execDuration=1h33m51.204329509s exitStatus="{0 2026-01-26 10:33:06.93742098 +0000 UTC}" hasBeenManuallyStopped=false restartCount=0
+Jan 26 10:33:07 UbuntuServer dockerd[1002]: time="2026-01-26T10:33:07.266019314Z" level=info msg="stopping event stream following graceful shutdown" error="<nil>" module=libcontainerd namespace=moby
+Jan 26 10:33:07 UbuntuServer dockerd[1002]: time="2026-01-26T10:33:07.269083035Z" level=info msg="Daemon shutdown complete"
+Jan 26 10:33:07 UbuntuServer systemd[1]: docker.service: Deactivated successfully.
+Jan 26 10:33:07 UbuntuServer systemd[1]: Stopped docker.service - Docker Application Container Engine.
+Jan 26 10:33:07 UbuntuServer systemd[1]: docker.service: Consumed 21.955s CPU time.
+-- Boot 0542b68605dd479aab8c88afb56df4af --
+Jan 26 12:28:51 UbuntuServer systemd[1]: Starting docker.service - Docker Application Container Engine...
+Jan 26 12:28:52 UbuntuServer dockerd[928]: time="2026-01-26T12:28:52.638128188Z" level=info msg="Starting up"
+Jan 26 12:28:52 UbuntuServer dockerd[928]: time="2026-01-26T12:28:52.647306669Z" level=info msg="OTEL tracing is not configured, using no-op tracer provider"
+Jan 26 12:28:52 UbuntuServer dockerd[928]: time="2026-01-26T12:28:52.649867486Z" level=info msg="CDI directory does not exist, skipping: failed to monitor for changes: no such file or directory" dir=/etc/cdi
+Jan 26 12:28:52 UbuntuServer dockerd[928]: time="2026-01-26T12:28:52.649961150Z" level=info msg="CDI directory does not exist, skipping: failed to monitor for changes: no such file or directory" dir=/var/run/cdi
+Jan 26 12:28:52 UbuntuServer dockerd[928]: time="2026-01-26T12:28:52.651972518Z" level=info msg="detected 127.0.0.53 nameserver, assuming systemd-resolved, so using resolv.conf: /run/systemd/resolve/resolv.conf"
+Jan 26 12:28:52 UbuntuServer dockerd[928]: time="2026-01-26T12:28:52.802717290Z" level=info msg="Creating a containerd client" address=/run/containerd/containerd.sock timeout=1m0s
+Jan 26 12:28:52 UbuntuServer dockerd[928]: time="2026-01-26T12:28:52.848076496Z" level=info msg="Loading containers: start."
+Jan 26 12:28:52 UbuntuServer dockerd[928]: time="2026-01-26T12:28:52.861695908Z" level=info msg="NRI is disabled"
+Jan 26 12:28:52 UbuntuServer dockerd[928]: time="2026-01-26T12:28:52.861789571Z" level=info msg="Starting daemon with containerd snapshotter integration enabled"
+Jan 26 12:28:52 UbuntuServer dockerd[928]: time="2026-01-26T12:28:52.868703382Z" level=info msg="Restoring containers: start."
+Jan 26 12:28:52 UbuntuServer dockerd[928]: time="2026-01-26T12:28:52.893598066Z" level=warning msg="failed to determine if container is already mounted" container=3a99d779a2ba4c1646f7e0b0a7fb6fd991232a9b2052aad3573fc5d59ecf8911
+Jan 26 12:28:52 UbuntuServer dockerd[928]: time="2026-01-26T12:28:52.893780807Z" level=warning msg="failed to determine if container is already mounted" container=c3dfc9228d82ead0a3e96b142b3ed8b96cb802453e049b7c11311f6b15587d9f
+Jan 26 12:28:52 UbuntuServer dockerd[928]: time="2026-01-26T12:28:52.893879598Z" level=warning msg="failed to determine if container is already mounted" container=1cad559a658d3b831036c7a1a2c5d9363893f52059904ada1d5097d0fa70186b
+Jan 26 12:28:52 UbuntuServer dockerd[928]: time="2026-01-26T12:28:52.893893197Z" level=warning msg="failed to determine if container is already mounted" container=5f98784e83d9d52c2415534c514f7cb930e6067496c6f6a913a0b2b4f413b235
+Jan 26 12:28:52 UbuntuServer dockerd[928]: time="2026-01-26T12:28:52.894173153Z" level=warning msg="failed to determine if container is already mounted" container=8c3679a54db8203afb428b0422f5c9cf4ce22157e0e0a63244ae3e2c21bbe668
+Jan 26 12:28:53 UbuntuServer dockerd[928]: time="2026-01-26T12:28:53.043756636Z" level=info msg="Deleting nftables IPv4 rules" error="exit status 1"
+Jan 26 12:28:53 UbuntuServer dockerd[928]: time="2026-01-26T12:28:53.061671848Z" level=info msg="Deleting nftables IPv6 rules" error="exit status 1"
+Jan 26 12:28:54 UbuntuServer dockerd[928]: time="2026-01-26T12:28:54.901505945Z" level=info msg="sbJoin: gwep4 ''->'f4f23fe3192f', gwep6 ''->''" eid=f4f23fe3192f ep=postgres-dev net=odoo18_odoo-dev-network nid=3ae944a7f8ca
+Jan 26 12:28:54 UbuntuServer dockerd[928]: time="2026-01-26T12:28:54.943813674Z" level=info msg="sbJoin: gwep4 ''->'58b8cc3c2190', gwep6 ''->''" eid=58b8cc3c2190 ep=odoo-dev net=odoo18_odoo-dev-network nid=3ae944a7f8ca
+Jan 26 12:28:55 UbuntuServer dockerd[928]: time="2026-01-26T12:28:55.168280027Z" level=info msg="Loading containers: done."
+Jan 26 12:28:55 UbuntuServer dockerd[928]: time="2026-01-26T12:28:55.223018792Z" level=info msg="Docker daemon" commit=f164e50 containerd-snapshotter=true storage-driver=overlayfs version=29.2.0-rc.2
+Jan 26 12:28:55 UbuntuServer dockerd[928]: time="2026-01-26T12:28:55.227771518Z" level=info msg="Initializing buildkit"
+Jan 26 12:28:55 UbuntuServer dockerd[928]: time="2026-01-26T12:28:55.321110020Z" level=info msg="Completed buildkit initialization"
+Jan 26 12:28:55 UbuntuServer dockerd[928]: time="2026-01-26T12:28:55.363147811Z" level=info msg="Daemon has completed initialization"
+Jan 26 12:28:55 UbuntuServer dockerd[928]: time="2026-01-26T12:28:55.364114366Z" level=info msg="API listen on /run/docker.sock"
+Jan 26 12:28:55 UbuntuServer systemd[1]: Started docker.service - Docker Application Container Engine.
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ exit
+[?2004lexit
+
+Script done on 2026-01-26 13:34:31+00:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-01-27 12:09:43+00:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="120" LINES="30"]
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ cd evidencias_1[Ke1
+[?2004l[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ cd odoo18
+[?2004lbash: cd: odoo18: No such file or directory
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ cd odoo18evidencias_e1exit[Ksudo journalctl -u docker --since "today" | tail -n 50[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cexit[Kcd evidencias_e1[7Podoo18[Kcd odoo18evidencias_e1exit[Ksudo journalctl -u docker --since "today" | tail -n 50[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kscript -af ~/evidencias_e1/f1[K[Ke1_evidencias.txt
+[?2004lScript started, output log file is '/home/bor/evidencias_e1/e1_evidencias.txt'.
+Script started on 2026-01-27 12:11:22+00:00 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="120" LINES="30"]
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ llss  --aa
+[?2004l
+[?2004l[0m[01;34m.[0m  [01;34m..[0m  e1_evidencias.txt
+[0m[01;34m.[0m  [01;34m..[0m  e1_evidencias.txt
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ llss  --ll
+
+[?2004l[?2004ltotal 56
+-rw-rw-r-- 1 bor bor 51639 Jan 27 12:12 e1_evidencias.txt
+total 56
+-rw-rw-r-- 1 bor bor 51639 Jan 27 12:12 e1_evidencias.txt
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ ddaattee
+[?2004l
+[?2004lTue Jan 27 12:12:30 PM UTC 2026Tue Jan 27 12:12:30 PM UTC 2026
+
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ wwhhooaammii
+[?2004l
+[?2004lbor
+bor
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ whoamiwhoami[2Pdate[2Pdatels -lls -laa[1Pexit[1Pexitsudo journalctl -u docker --since "today" | tail -n 50sudo journalctl -u docker --since "today" | tail -n 50[1@p warning[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1@p warning[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cpidstat 1 3[K[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cpidstat 1 3[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kccdd
+[?2004l
+[?2004l[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ cdcdwhoamiwhoami[2Pdate[2Pdatels -lls -laa[1Pexit[1Pexitsudo journalctl -u docker --since "today" | tail -n 50sudo journalctl -u docker --since "today" | tail -n 50[1@p warning[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1@p warning[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cpidstat 1 3[K[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cpidstat 1 3[K[3@iostat -xz[C[C[C[C[3@iostat -xz[C[C[C[Csudo apt-get install -y sysstatsudo apt-get install -y sysstat[12Pupdate[12Pupdatedocker exec -it <contenedor_postgres> psql -U odoo -d postgres -c "SELECT now();"docker exec -it <contenedor_postgres> psql -U odoo -d postgres -c "SELECT now();"[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo docker logs --tail 50[K[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo docker logs --tail 50[K[K[Ktop odoo18top odoo18<contenedor_odoo><contenedor_odoo>[4Pstats --no-stream[4Pstats --no-stream[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[5P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[5P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cmount | column -t | head -n 30[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cmount | column -t | head -n 30[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cdf -hT[K[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cdf -hT[K[1P-hT[1P-hTlsblk -flsblk -fecho '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstabecho '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cswapon --show[K[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cswapon --show[Kudo swapon /swapfileudo swapon /swapfilemkswap[C[C[C[C[C[C[C[C[C[Cmkswap[C[C[C[C[C[C[C[C[C[C[3@chmod 600[C[C[C[C[C[C[C[C[C[C[3@chmod 600[C[C[C[C[C[C[C[C[C[C[6@fallocate -l 2g[C[C[C[C[C[C[C[C[C[C[6@fallocate -l 2g[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[15Pcat /proc/swaps[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[15Pcat /proc/swaps[2Pswapon --show[2Pswapon --showcat /proc/swapscat /proc/swaps[2Pswapon --show[2Pswapon --showudo journalctl --disk-usageudo journalctl --disk-usagesysctl --system | tail -n 20sysctl --system | tail -n 20[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cecho "vm.swappiness=10" | sudo tee /etc/sysctl.d/99-erp.conf[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cecho "vm.swappiness=10" | sudo tee /etc/sysctl.d/99-erp.conf[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[29Psudo sysctl -w vm.swappiness=10[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[29Psudo sysctl -w vm.swappiness=10[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kssccrriipptt  --aaff  ~~//eevviiddeenncciiaass__ee11//ee11__eevviiddeenncciiaass..ttxxtt
+[?2004l
+[?2004lScript started, output log file is '/home/bor/evidencias_e1/e1_evidencias.txt'.Script started, output log file is '/home/bor/evidencias_e1/e1_evidencias.txt'.
+
+Script started on 2026-01-27 12:13:39+00:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="120" LINES="30"]
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ lllsss   ---lll
+[?2004l
+[?2004l
+[?2004ltotal 64
+drwxrwxr-x 2 bor bor  4096 Jan 26 12:39 [0m[01;34mevidencias_e1[0m
+-rw-rw-r-- 1 bor bor 22405 Jan 15 10:48 get-docker.sh
+drwx------ 4 bor bor  4096 Jan 15 11:02 [01;34modoo18[0m
+-rw------- 1 bor bor     2 Jan 16 13:21 script.sh.save
+drwx------ 3 bor bor  4096 Jan 21 11:32 [01;34msnap[0m
+-rw-rw-r-- 1 bor bor 22403 Jan 15 10:49 test-docker.sh
+[?2004htotal 64
+drwxrwxr-x 2 bor bor  4096 Jan 26 12:39 [0m[01;34mevidencias_e1[0m
+-rw-rw-r-- 1 bor bor 22405 Jan 15 10:48 get-docker.sh
+drwx------ 4 bor bor  4096 Jan 15 11:02 [01;34modoo18[0m
+-rw------- 1 bor bor     2 Jan 16 13:21 script.sh.save
+drwx------ 3 bor bor  4096 Jan 21 11:32 [01;34msnap[0m
+-rw-rw-r-- 1 bor bor 22403 Jan 15 10:49 test-docker.sh
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ total 64
+drwxrwxr-x 2 bor bor  4096 Jan 26 12:39 [0m[01;34mevidencias_e1[0m
+-rw-rw-r-- 1 bor bor 22405 Jan 15 10:48 get-docker.sh
+drwx------ 4 bor bor  4096 Jan 15 11:02 [01;34modoo18[0m
+-rw------- 1 bor bor     2 Jan 16 13:21 script.sh.save
+drwx------ 3 bor bor  4096 Jan 21 11:32 [01;34msnap[0m
+-rw-rw-r-- 1 bor bor 22403 Jan 15 10:49 test-docker.sh
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ ]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ lllsss   ---aaa
+[?2004l
+[?2004l
+[?2004l[0m[01;34m.[0m              .bash_logout  [01;34m.config[0m        [01;34m.local[0m    script.sh.save  .sudo_as_admin_successful
+[01;34m..[0m             .bashrc       [01;34mevidencias_e1[0m  [01;34modoo18[0m    [01;34msnap[0m            test-docker.sh
+.bash_history  [01;34m.cache[0m        get-docker.sh  .profile  [01;34m.ssh[0m
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [0m[01;34m.[0m              .bash_logout  [01;34m.config[0m        [01;34m.local[0m    script.sh.save  .sudo_as_admin_successful
+[01;34m..[0m             .bashrc       [01;34mevidencias_e1[0m  [01;34modoo18[0m    [01;34msnap[0m            test-docker.sh
+.bash_history  [01;34m.cache[0m        get-docker.sh  .profile  [01;34m.ssh[0m
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [0m[01;34m.[0m              .bash_logout  [01;34m.config[0m        [01;34m.local[0m    script.sh.save  .sudo_as_admin_successful
+[01;34m..[0m             .bashrc       [01;34mevidencias_e1[0m  [01;34modoo18[0m    [01;34msnap[0m            test-docker.sh
+.bash_history  [01;34m.cache[0m        get-docker.sh  .profile  [01;34m.ssh[0m
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ ls -als -als -alll[1Pexit[1Pexit[1Pexitsudo journalctl -u docker --since "today" | tail -n 50sudo journalctl -u docker --since "today" | tail -n 50sudo journalctl -u docker --since "today" | tail -n 50[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kooodddoooooo111888
+[?2004l
+[?2004l
+[?2004lodoo18: command not found
+odoo18: command not found
+odoo18: command not found
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ cccddd   ooodddoooooo111888
+[?2004l[?2004h]0;bor@UbuntuServer: ~/odoo18[01;32mbor@UbuntuServer[00m:[01;34m~/odoo18[00m$ 
+[?2004l[?2004h]0;bor@UbuntuServer: ~/odoo18[01;32mbor@UbuntuServer[00m:[01;34m~/odoo18[00m$ 
+[?2004l[?2004h]0;bor@UbuntuServer: ~/odoo18[01;32mbor@UbuntuServer[00m:[01;34m~/odoo18[00m$ cccddd
+[?2004l[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 
+[?2004l[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 
+[?2004l[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ cccddd   eeevvviiidddeeennnccciiiaaasss___eee111
+[?2004l[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ 
+[?2004l[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ 
+[?2004l[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ dddoooccckkkeeerrr   pppsss   [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kcccddd
+[?2004l[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 
+[?2004l[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 
+[?2004l[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sssuuudddooo   dddoooccceeerrr   [K[K[K[K[K[K[K[K[K[K[K[Kccckkkeeerrr   pppsss   ------fffooorrrmmmaaattt   """tttaaabbbllleee   {{{{{{...NNNaaammmeeesss}}}}}}\\\ttt{{{{{{...IIImmmaaagggeeesss}}}}}}\\\ttt{{{{{{...SSStttaaaTTT[K[K[Ktttuuusss}}}}}}\\\ttt{{{{{{...PPPooorrrtttsss}}}}}}"""
+[?2004l
+[?2004l
+[?2004l[sudo] password for bor: [sudo] password for bor: [sudo] password for bor: 
+
+
+failed to execute template: template: :1:20: executing "" at <.Images>: can't evaluate field Images in type *formatter.ContainerContext
+failed to execute template: template: :1:20: executing "" at <.Images>: can't evaluate field Images in type *formatter.ContainerContext
+failed to execute template: template: :1:20: executing "" at <.Images>: can't evaluate field Images in type *formatter.ContainerContext
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo docker ps --format "table {{.Names}}\t{{.Images}}\t{{.Status}}\t{{.Ports}}"sudo docker ps --format "table {{.Names}}\t{{.Images}}\t{{.Status}}\t{{.Ports}}"sudo docker ps --format "table {{.Names}}\t{{.Images}}\t{{.Status}}\t{{.Ports}}"
+[?2004l
+[?2004l
+[?2004lfailed to execute template: template: :1:20: executing "" at <.Images>: can't evaluate field Images in type *formatter.ContainerContext
+failed to execute template: template: :1:20: executing "" at <.Images>: can't evaluate field Images in type *formatter.ContainerContext
+failed to execute template: template: :1:20: executing "" at <.Images>: can't evaluate field Images in type *formatter.ContainerContext
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo docker ps --format "table {{.Names}}\t{{.Images}}\t{{.Status}}\t{{.Ports}}"sudo docker ps --format "table {{.Names}}\t{{.Images}}\t{{.Status}}\t{{.Ports}}"sudo docker ps --format "table {{.Names}}\t{{.Images}}\t{{.Status}}\t{{.Ports}}"[1P}}\t{{.Status}}\t{{.Ports}}"[1P}}\t{{.Status}}\t{{.Ports}}"[1P}}\t{{.Status}}\t{{.Ports}}"
+[?2004l
+[?2004l
+[?2004lNAMES          IMAGE                STATUS                 PORTS
+odoo-dev       odoo:18.0            Up 3 hours (healthy)   0.0.0.0:8069->8069/tcp, [::]:8069->8069/tcp, 8071-8072/tcp
+postgres-dev   postgres:16-alpine   Up 3 hours (healthy)   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+NAMES          IMAGE                STATUS                 PORTS
+odoo-dev       odoo:18.0            Up 3 hours (healthy)   0.0.0.0:8069->8069/tcp, [::]:8069->8069/tcp, 8071-8072/tcp
+postgres-dev   postgres:16-alpine   Up 3 hours (healthy)   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+NAMES          IMAGE                STATUS                 PORTS
+odoo-dev       odoo:18.0            Up 3 hours (healthy)   0.0.0.0:8069->8069/tcp, [::]:8069->8069/tcp, 8071-8072/tcp
+postgres-dev   postgres:16-alpine   Up 3 hours (healthy)   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sssuuudddooo   dddoooccckkkeeerrr   cccmmmpppooossseee   [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kooommmpppooossseee   lllsss   222>>>   [K[K[K///dddeeevvv///nnnuuullllll   ||||||   tttrrruuueee
+[?2004l
+[?2004l
+[?2004lNAME                STATUS              CONFIG FILES
+odoo18              running(2)          /home/bor/odoo18/docker-compose.yml
+NAME                STATUS              CONFIG FILES
+odoo18              running(2)          /home/bor/odoo18/docker-compose.yml
+NAME                STATUS              CONFIG FILES
+odoo18              running(2)          /home/bor/odoo18/docker-compose.yml
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ lllssscccpppuuu
+[?2004l
+[?2004l
+[?2004lArchitecture:             x86_64Architecture:             x86_64Architecture:             x86_64
+  CPU op-mode(s):         32-bit, 64-bit
+  Address sizes:          39 bits physical, 48 bits virtual
+  Byte Order:             Little Endian
+CPU(s):                   4
+  On-line CPU(s) list:    0-3
+Vendor ID:                GenuineIntel
+  Model name:             11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+    CPU family:           6
+    Model:                140
+    Thread(s) per core:   1
+    Core(s) per socket:   4
+    Socket(s):            1
+    Stepping:             1
+    BogoMIPS:             4838.41
+    Flags:                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse s
+                          se2 ht syscall nx rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_f
+                          req pni pclmulqdq ssse3 cx16 pcid sse4_1 sse4_2 movbe popcnt rdrand hypervisor lahf_lm abm 3dn
+                          owprefetch ibrs_enhanced fsgsbase bmi1 bmi2 invpcid rdseed adx clflushopt sha_ni arat md_clear
+                           flush_l1d arch_capabilities
+Virtualization features:  
+  Hypervisor vendor:      KVM
+  Virtualization type:    full
+Caches (sum of all):      
+  L1d:                    192 KiB (4 instances)
+  L1i:                    128 KiB (4 instances)
+  L2:                     5 MiB (4 instances)
+  L3:                     32 MiB (4 instances)
+NUMA:                     
+  NUMA node(s):           1
+  NUMA node0 CPU(s):      0-3
+Vulnerabilities:          
+  Gather data sampling:   Not affected
+  Itlb multihit:          Not affected
+  L1tf:                   Not affected
+  Mds:                    Not affected
+  Meltdown:               Not affected
+  Mmio stale data:        Not affected
+  Reg file data sampling: Not affected
+  Retbleed:               Mitigation; Enhanced IBRS
+  Spec rstack overflow:   Not affected
+  Spec store bypass:      Vulnerable
+  Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+  Spectre v2:             Mitigation; 
+  CPU op-mode(s):         32-bit, 64-bit
+  Address sizes:          39 bits physical, 48 bits virtual
+  Byte Order:             Little Endian
+CPU(s):                   4
+  On-line CPU(s) list:    0-3
+Vendor ID:                GenuineIntel
+  Model name:             11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+    CPU family:           6
+    Model:                140
+    Thread(s) per core:   1
+    Core(s) per socket:   4
+    Socket(s):            1
+    Stepping:             1
+    BogoMIPS:             4838.41
+    Flags:                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse s
+                          se2 ht syscall nx rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_f
+                          req pni pclmulqdq ssse3 cx16 pcid sse4_1 sse4_2 movbe popcnt rdrand hypervisor lahf_lm abm 3dn
+                          owprefetch ibrs_enhanced fsgsbase bmi1 bmi2 invpcid rdseed adx clflushopt sha_ni arat md_clear
+                           flush_l1d arch_capabilities
+Virtualization features:  
+  Hypervisor vendor:      KVM
+  Virtualization type:    full
+Caches (sum of all):      
+  L1d:                    192 KiB (4 instances)
+  L1i:                    128 KiB (4 instances)
+  L2:                     5 MiB (4 instances)
+  L3:                     32 MiB (4 instances)
+NUMA:                     
+  NUMA node(s):           1
+  NUMA node0 CPU(s):      0-3
+Vulnerabilities:          
+  Gather data sampling:   Not affected
+  Itlb multihit:          Not affected
+  L1tf:                   Not affected
+  Mds:                    Not affected
+  Meltdown:               Not affected
+  Mmio stale data:        Not affected
+  Reg file data sampling: Not affected
+  Retbleed:               Mitigation; Enhanced IBRS
+  Spec rstack overflow:   Not affected
+  Spec store bypass:      Vulnerable
+  Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+  Spectre v2:             Mitigation; Enhanced / Automatic IBRS; RSB filling; PBRSB-eIBRS SW sequence; BHI SW loop, KVM 
+                          SW loop
+  Srbds:                  Not affected
+  Tsx async abort:        Not affected
+  Vmscape:                Not affected
+Enhanced / Automatic IBRS; RSB filling; PBRSB-eIBRS SW sequence; BHI SW loop, KVM 
+                          SW loop
+  Srbds:                  Not affected
+  Tsx async abort:        Not affected
+  Vmscape:                Not affected
+[?2004h[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ ]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 
+  CPU op-mode(s):         32-bit, 64-bit
+  Address sizes:          39 bits physical, 48 bits virtual
+  Byte Order:             Little Endian
+CPU(s):                   4
+  On-line CPU(s) list:    0-3
+Vendor ID:                GenuineIntel
+  Model name:             11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+    CPU family:           6
+    Model:                140
+    Thread(s) per core:   1
+    Core(s) per socket:   4
+    Socket(s):            1
+    Stepping:             1
+    BogoMIPS:             4838.41
+    Flags:                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse s
+                          se2 ht syscall nx rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_f
+                          req pni pclmulqdq ssse3 cx16 pcid sse4_1 sse4_2 movbe popcnt rdrand hypervisor lahf_lm abm 3dn
+                          owprefetch ibrs_enhanced fsgsbase bmi1 bmi2 invpcid rdseed adx clflushopt sha_ni arat md_clear
+                           flush_l1d arch_capabilities
+Virtualization features:  
+  Hypervisor vendor:      KVM
+  Virtualization type:    full
+Caches (sum of all):      
+  L1d:                    192 KiB (4 instances)
+  L1i:                    128 KiB (4 instances)
+  L2:                     5 MiB (4 instances)
+  L3:                     32 MiB (4 instances)
+NUMA:                     
+  NUMA node(s):           1
+  NUMA node0 CPU(s):      0-3
+Vulnerabilities:          
+  Gather data sampling:   Not affected
+  Itlb multihit:          Not affected
+  L1tf:                   Not affected
+  Mds:                    Not affected
+  Meltdown:               Not affected
+  Mmio stale data:        Not affected
+  Reg file data sampling: Not affected
+  Retbleed:               Mitigation; Enhanced IBRS
+  Spec rstack overflow:   Not affected
+  Spec store bypass:      Vulnerable
+  Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+  Spectre v2:             Mitigation; Enhanced / Automatic IBRS; RSB filling; PBRSB-eIBRS SW sequence; BHI SW loop, KVM 
+                          SW loop
+  Srbds:                  Not affected
+  Tsx async abort:        Not affected
+  Vmscape:                Not affected
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ uuuppptttiiimmmeee
+[?2004l
+[?2004l
+[?2004l 12:33:07 up  3:16,  1 user,  load average: 0.38, 0.40, 0.21
+ 12:33:07 up  3:16,  1 user,  load average: 0.38, 0.40, 0.21
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$  12:33:07 up  3:16,  1 user,  load average: 0.38, 0.40, 0.21
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ tttoooppp   ---bbb   ---nnn   111   |||   hhheeeaaaddd   ---nnn   222000
+
+[?2004l
+[?2004l[?2004ltop - 12:33:25 up  3:16,  1 user,  load average: 0.34, 0.39, 0.21
+Tasks: 165 total,   1 running, 164 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  10984.3 total,   9380.6 free,    777.2 used,   1122.7 buff/cache     
+MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.  10207.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   22280  13088   9376 S   0.0   0.1   0:01.91 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.04 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_wo+
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     10 root       0 -20       0      0      0 I   0.0   0.0   0:00.37 kworker+
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     14 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     15 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     16 root      20   0       0      0      0 S   0.0   0.0   0:01.88 ksoftir+
+top - 12:33:25 up  3:16,  1 user,  load average: 0.34, 0.39, 0.21
+Tasks: 165 total,   1 running, 164 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  10984.3 total,   9380.6 free,    777.2 used,   1122.7 buff/cache     
+MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.  10207.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   22280  13088   9376 S   0.0   0.1   0:01.91 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.04 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_wo+
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     10 root       0 -20       0      0      0 I   0.0   0.0   0:00.37 kworker+
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     14 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     15 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     16 root      20   0       0      0      0 S   0.0   0.0   0:01.88 ksoftir+
+top - 12:33:25 up  3:16,  1 user,  load average: 0.34, 0.39, 0.21
+Tasks: 165 total,   1 running, 164 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :  10984.3 total,   9380.6 free,    777.2 used,   1122.7 buff/cache     
+MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.  10207.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   22280  13088   9376 S   0.0   0.1   0:01.91 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.04 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_wo+
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     10 root       0 -20       0      0      0 I   0.0   0.0   0:00.37 kworker+
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     14 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     15 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     16 root      20   0       0      0      0 S   0.0   0.0   0:01.88 ksoftir+
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ fffrrreeeeee   ---hhh
+[?2004l
+[?2004l
+[?2004l               total        used        free      shared  buff/cache   available
+Mem:            10Gi       777Mi       9.2Gi        30Mi       1.1Gi         9Gi
+Swap:          2.0Gi          0B       2.0Gi
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$                total        used        free      shared  buff/cache   available
+Mem:            10Gi       777Mi       9.2Gi        30Mi       1.1Gi         9Gi
+Swap:          2.0Gi          0B       2.0Gi
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$                total        used        free      shared  buff/cache   available
+Mem:            10Gi       777Mi       9.2Gi        30Mi       1.1Gi         9Gi
+Swap:          2.0Gi          0B       2.0Gi
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ vvvmmmssstttaaattt   111   555
+[?2004l
+[?2004l
+[?2004lprocs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 1  0      0 9605464  62536 1087276    0    0    78    41  358    0  0  0 99  0  0  0
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 1  0      0 9605464  62536 1087276    0    0    78    41  358    0  0  0 99  0  0  0
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 1  0      0 9605464  62536 1087276    0    0    78    41  358    0  0  0 99  0  0  0
+ 1  0      0 9605464  62536 1087320    0    0     0     0  610  890  0  1 99  0  0  0
+ 1  0      0 9605464  62536 1087320    0    0     0     0  610  890  0  1 99  0  0  0
+ 1  0      0 9605464  62536 1087320    0    0     0     0  610  890  0  1 99  0  0  0
+ 0  0      0 9605464  62544 1087320    0    0     0    88  295  145  0  1 99  0  0  0
+ 0  0      0 9605464  62544 1087320    0    0     0    88  295  145  0  1 99  0  0  0
+ 0  0      0 9605464  62544 1087320    0    0     0    88  295  145  0  1 99  0  0  0
+ 1  0      0 9620596  62544 1087332    0    0     0     0  973  961  1  2 97  0  0  0
+ 1  0      0 9620596  62544 1087332    0    0     0     0  973  961  1  2 97  0  0  0
+ 1  0      0 9620596  62544 1087332    0    0     0     0  973  961  1  2 97  0  0  0
+ 0  0      0 9620596  62544 1087332    0    0     0     0  170   52  0  0 100  0  0  0
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$  0  0      0 9620596  62544 1087332    0    0     0     0  170   52  0  0 100  0  0  0
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$  0  0      0 9620596  62544 1087332    0    0     0     0  170   52  0  0 100  0  0  0
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ lllsssbbblllkkk   ---fff
+[?2004l
+[?2004l
+[?2004lNAME   FSTYPE FSVER LABEL UUID                                 FSAVAIL FSUSE% MOUNTPOINTSNAME   FSTYPE FSVER LABEL UUID                                 FSAVAIL FSUSE% MOUNTPOINTSNAME   FSTYPE FSVER LABEL UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
+loop0                                                                0   100% /snap/core22/2216
+loop1                                                                0   100% /snap/snapd/25935
+loop2                                                                0   100% /snap/ngrok/340
+sda                                                                           
+├─sda1                                                                        
+└─sda2 ext4   1.0         7569407c-8213-4daf-ab34-bbfcdf756de5     84G     9% /
+sr0                                                                           
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 
+loop0                                                                0   100% /snap/core22/2216
+loop1                                                                0   100% /snap/snapd/25935
+loop2                                                                0   100% /snap/ngrok/340
+sda                                                                           
+├─sda1                                                                        
+└─sda2 ext4   1.0         7569407c-8213-4daf-ab34-bbfcdf756de5     84G     9% /
+sr0                                                                           
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 
+loop0                                                                0   100% /snap/core22/2216
+loop1                                                                0   100% /snap/snapd/25935
+loop2                                                                0   100% /snap/ngrok/340
+sda                                                                           
+├─sda1                                                                        
+└─sda2 ext4   1.0         7569407c-8213-4daf-ab34-bbfcdf756de5     84G     9% /
+sr0                                                                           
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ dddfff   ---hhhttt
+[?2004l
+[?2004l
+[?2004ldf: option requires an argument -- 't'df: option requires an argument -- 't'df: option requires an argument -- 't'
+Try 'df --help' for more information.
+
+Try 'df --help' for more information.
+
+Try 'df --help' for more information.
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ df -htdf -htdf -ht[K[K[KTTT
+
+[?2004l[?2004l
+[?2004lFilesystem     Type   Size  Used Avail Use% Mounted onFilesystem     Type   Size  Used Avail Use% Mounted on
+tmpfs          tmpfs  1.1G  1.3M  1.1G   1% /run
+/dev/sda2      ext4    98G  8.9G   84G  10% /
+tmpfs          tmpfs  5.4G     0  5.4G   0% /dev/shm
+tmpfs          tmpfs  5.0M     0  5.0M   0% /run/lock
+tmpfs          tmpfs  1.1G   12K  1.1G   1% /run/user/1000
+Filesystem     Type   Size  Used Avail Use% Mounted on
+tmpfs          tmpfs  1.1G  1.3M  1.1G   1% /run
+/dev/sda2      ext4    98G  8.9G   84G  10% /
+tmpfs          tmpfs  5.4G     0  5.4G   0% /dev/shm
+tmpfs          tmpfs  5.0M     0  5.0M   0% /run/lock
+tmpfs          tmpfs  1.1G   12K  1.1G   1% /run/user/1000
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 
+tmpfs          tmpfs  1.1G  1.3M  1.1G   1% /run
+/dev/sda2      ext4    98G  8.9G   84G  10% /
+tmpfs          tmpfs  5.4G     0  5.4G   0% /dev/shm
+tmpfs          tmpfs  5.0M     0  5.0M   0% /run/lock
+tmpfs          tmpfs  1.1G   12K  1.1G   1% /run/user/1000
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ DDDUUU   ---XXXHHH   ///VVVAAARRR[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kddduuu   ---xxxhhh   ///vvvaaarrr///llliiibbb///dddoooccckkkeeerrr   222>>>///dddeeevvv///nnnuuullllll   |||hhheeeaaaddd head head head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head[K]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ du -xh /var/lib/docker 2>/dev/null | head
+[?2004l
+[?2004l
+[?2004l4.0K	/var/lib/docker
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 4.0K	/var/lib/docker
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 4.0K	/var/lib/docker
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ iiippp   aaa
+[?2004l
+[?2004l
+[?2004l1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 08:00:27:9d:00:04 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.1.109/24 metric 100 brd 192.168.1.255 scope global dynamic enp0s3
+       valid_lft 31299sec preferred_lft 31299sec
+    inet6 fe80::a00:27ff:fe9d:4/64 scope link 
+       valid_lft forever preferred_lft forever
+3: br-3ae944a7f8ca: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default 
+    link/ether de:2c:9e:1a:7a:68 brd ff:ff:ff:ff:ff:ff
+    inet 172.18.0.1/16 brd 172.18.255.255 scope global br-3ae944a7f8ca
+       valid_lft forever preferred_lft forever
+    inet6 fe80::dc2c:9eff:fe1a:7a68/64 scope link 
+       valid_lft forever preferred_lft forever
+4: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default 
+    link/ether 76:cd:c6:0d:d1:3f brd ff:ff:ff:ff:ff:ff
+    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+       valid_lft forever preferred_lft forever
+5: vethde460f4@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br-3ae944a7f8ca state UP group default 
+    link/ether 26:f7:86:61:79:6a brd ff:ff:ff:ff:ff:ff link-netnsid 0
+    inet6 fe80::24f7:86ff:fe61:796a/64 scope link 
+       valid_lft forever preferred_lft forever
+6: veth7e3d3f0@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br-3ae944a7f8ca state UP group default 
+    link/ether 22:fe:ed:b4:b3:32 brd ff:ff:ff:ff:ff:ff link-netnsid 1
+    inet6 fe80::20fe:edff:feb4:b332/64 scope link 
+       valid_lft forever preferred_lft forever
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 08:00:27:9d:00:04 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.1.109/24 metric 100 brd 192.168.1.255 scope global dynamic enp0s3
+       valid_lft 31299sec preferred_lft 31299sec
+    inet6 fe80::a00:27ff:fe9d:4/64 scope link 
+       valid_lft forever preferred_lft forever
+3: br-3ae944a7f8ca: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default 
+    link/ether de:2c:9e:1a:7a:68 brd ff:ff:ff:ff:ff:ff
+    inet 172.18.0.1/16 brd 172.18.255.255 scope global br-3ae944a7f8ca
+       valid_lft forever preferred_lft forever
+    inet6 fe80::dc2c:9eff:fe1a:7a68/64 scope link 
+       valid_lft forever preferred_lft forever
+4: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default 
+    link/ether 76:cd:c6:0d:d1:3f brd ff:ff:ff:ff:ff:ff
+    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+       valid_lft forever preferred_lft forever
+5: vethde460f4@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br-3ae944a7f8ca state UP group default 
+    link/ether 26:f7:86:61:79:6a brd ff:ff:ff:ff:ff:ff link-netnsid 0
+    inet6 fe80::24f7:86ff:fe61:796a/64 scope link 
+       valid_lft forever preferred_lft forever
+6: veth7e3d3f0@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br-3ae944a7f8ca state UP group default 
+    link/ether 22:fe:ed:b4:b3:32 brd ff:ff:ff:ff:ff:ff link-netnsid 1
+    inet6 fe80::20fe:edff:feb4:b332/64 scope link 
+       valid_lft forever preferred_lft forever
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 08:00:27:9d:00:04 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.1.109/24 metric 100 brd 192.168.1.255 scope global dynamic enp0s3
+       valid_lft 31299sec preferred_lft 31299sec
+    inet6 fe80::a00:27ff:fe9d:4/64 scope link 
+       valid_lft forever preferred_lft forever
+3: br-3ae944a7f8ca: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default 
+    link/ether de:2c:9e:1a:7a:68 brd ff:ff:ff:ff:ff:ff
+    inet 172.18.0.1/16 brd 172.18.255.255 scope global br-3ae944a7f8ca
+       valid_lft forever preferred_lft forever
+    inet6 fe80::dc2c:9eff:fe1a:7a68/64 scope link 
+       valid_lft forever preferred_lft forever
+4: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default 
+    link/ether 76:cd:c6:0d:d1:3f brd ff:ff:ff:ff:ff:ff
+    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+       valid_lft forever preferred_lft forever
+5: vethde460f4@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br-3ae944a7f8ca state UP group default 
+    link/ether 26:f7:86:61:79:6a brd ff:ff:ff:ff:ff:ff link-netnsid 0
+    inet6 fe80::24f7:86ff:fe61:796a/64 scope link 
+       valid_lft forever preferred_lft forever
+6: veth7e3d3f0@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br-3ae944a7f8ca state UP group default 
+    link/ether 22:fe:ed:b4:b3:32 brd ff:ff:ff:ff:ff:ff link-netnsid 1
+    inet6 fe80::20fe:edff:feb4:b332/64 scope link 
+       valid_lft forever preferred_lft forever
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ iiippp   rrr
+[?2004l
+[?2004l
+[?2004ldefault via 192.168.1.1 dev enp0s3 proto dhcp src 192.168.1.109 metric 100 default via 192.168.1.1 dev enp0s3 proto dhcp src 192.168.1.109 metric 100 default via 192.168.1.1 dev enp0s3 proto dhcp src 192.168.1.109 metric 100 
+80.58.61.250 via 192.168.1.1 dev enp0s3 proto dhcp src 192.168.1.109 metric 100 
+80.58.61.254 via 192.168.1.1 dev enp0s3 proto dhcp src 192.168.1.109 metric 100 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+172.18.0.0/16 dev br-3ae944a7f8ca proto kernel scope link src 172.18.0.1 
+192.168.1.0/24 dev enp0s3 proto kernel scope link src 192.168.1.109 metric 100 
+192.168.1.1 dev enp0s3 proto dhcp scope link src 192.168.1.109 metric 100 
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 
+80.58.61.250 via 192.168.1.1 dev enp0s3 proto dhcp src 192.168.1.109 metric 100 
+80.58.61.254 via 192.168.1.1 dev enp0s3 proto dhcp src 192.168.1.109 metric 100 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+172.18.0.0/16 dev br-3ae944a7f8ca proto kernel scope link src 172.18.0.1 
+192.168.1.0/24 dev enp0s3 proto kernel scope link src 192.168.1.109 metric 100 
+192.168.1.1 dev enp0s3 proto dhcp scope link src 192.168.1.109 metric 100 
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 
+80.58.61.250 via 192.168.1.1 dev enp0s3 proto dhcp src 192.168.1.109 metric 100 
+80.58.61.254 via 192.168.1.1 dev enp0s3 proto dhcp src 192.168.1.109 metric 100 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+172.18.0.0/16 dev br-3ae944a7f8ca proto kernel scope link src 172.18.0.1 
+192.168.1.0/24 dev enp0s3 proto kernel scope link src 192.168.1.109 metric 100 
+192.168.1.1 dev enp0s3 proto dhcp scope link src 192.168.1.109 metric 100 
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ ssssss   ---tttuuulllpppnnn   |||   hhheeeaaaddd   ---nnn   333000
+[?2004l
+[?2004l
+[?2004lNetid State  Recv-Q Send-Q        Local Address:Port Peer Address:PortProcess
+udp   UNCONN 0      0                127.0.0.54:53        0.0.0.0:*          
+udp   UNCONN 0      0             127.0.0.53%lo:53        0.0.0.0:*          
+udp   UNCONN 0      0      192.168.1.109%enp0s3:68        0.0.0.0:*          
+tcp   LISTEN 0      4096                0.0.0.0:8069      0.0.0.0:*          
+tcp   LISTEN 0      4096             127.0.0.54:53        0.0.0.0:*          
+tcp   LISTEN 0      4096          127.0.0.53%lo:53        0.0.0.0:*          
+tcp   LISTEN 0      4096                0.0.0.0:5432      0.0.0.0:*          
+tcp   LISTEN 0      4096                0.0.0.0:22        0.0.0.0:*          
+tcp   LISTEN 0      4096                   [::]:8069         [::]:*          
+tcp   LISTEN 0      4096                   [::]:5432         [::]:*          
+tcp   LISTEN 0      4096                   [::]:22           [::]:*          
+Netid State  Recv-Q Send-Q        Local Address:Port Peer Address:PortProcess
+udp   UNCONN 0      0                127.0.0.54:53        0.0.0.0:*          
+udp   UNCONN 0      0             127.0.0.53%lo:53        0.0.0.0:*          
+udp   UNCONN 0      0      192.168.1.109%enp0s3:68        0.0.0.0:*          
+tcp   LISTEN 0      4096                0.0.0.0:8069      0.0.0.0:*          
+tcp   LISTEN 0      4096             127.0.0.54:53        0.0.0.0:*          
+tcp   LISTEN 0      4096          127.0.0.53%lo:53        0.0.0.0:*          
+tcp   LISTEN 0      4096                0.0.0.0:5432      0.0.0.0:*          
+tcp   LISTEN 0      4096                0.0.0.0:22        0.0.0.0:*          
+tcp   LISTEN 0      4096                   [::]:8069         [::]:*          
+tcp   LISTEN 0      4096                   [::]:5432         [::]:*          
+tcp   LISTEN 0      4096                   [::]:22           [::]:*          
+Netid State  Recv-Q Send-Q        Local Address:Port Peer Address:PortProcess
+udp   UNCONN 0      0                127.0.0.54:53        0.0.0.0:*          
+udp   UNCONN 0      0             127.0.0.53%lo:53        0.0.0.0:*          
+udp   UNCONN 0      0      192.168.1.109%enp0s3:68        0.0.0.0:*          
+tcp   LISTEN 0      4096                0.0.0.0:8069      0.0.0.0:*          
+tcp   LISTEN 0      4096             127.0.0.54:53        0.0.0.0:*          
+tcp   LISTEN 0      4096          127.0.0.53%lo:53        0.0.0.0:*          
+tcp   LISTEN 0      4096                0.0.0.0:5432      0.0.0.0:*          
+tcp   LISTEN 0      4096                0.0.0.0:22        0.0.0.0:*          
+tcp   LISTEN 0      4096                   [::]:8069         [::]:*          
+tcp   LISTEN 0      4096                   [::]:5432         [::]:*          
+tcp   LISTEN 0      4096                   [::]:22           [::]:*          
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ pppiiinnnggg   ---ccc   444   888...888...888...888
+
+[?2004l
+[?2004l[?2004lPING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+
+
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=117 time=39.2 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=117 time=39.2 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=117 time=39.2 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=117 time=27.6 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=117 time=27.6 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=117 time=27.6 ms
+64 bytes from 8.8.8.8: icmp_seq=4 ttl=117 time=78.6 ms
+64 bytes from 8.8.8.8: icmp_seq=4 ttl=117 time=78.6 ms
+64 bytes from 8.8.8.8: icmp_seq=4 ttl=117 time=78.6 ms
+
+--- 8.8.8.8 ping statistics ---
+4 packets transmitted, 3 received, 25% packet loss, time 3140ms
+rtt min/avg/max/mdev = 27.550/48.419/78.551/21.826 ms
+
+--- 8.8.8.8 ping statistics ---
+4 packets transmitted, 3 received, 25% packet loss, time 3140ms
+rtt min/avg/max/mdev = 27.550/48.419/78.551/21.826 ms
+
+--- 8.8.8.8 ping statistics ---
+4 packets transmitted, 3 received, 25% packet loss, time 3140ms
+rtt min/avg/max/mdev = 27.550/48.419/78.551/21.826 ms
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ nnnppprrroooccc
+[?2004l
+[?2004l
+[?2004l4
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 4
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 4
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ cccaaattt   ///ppprrroooccc///mmmeeemmmiiinnnfffooo   |||   hhheeeaaaddd   ---nnn   222000
+[?2004l
+[?2004l
+[?2004lMemTotal:       11247912 kB
+MemFree:         9623240 kB
+MemAvailable:   10472416 kB
+Buffers:           62912 kB
+Cached:          1024956 kB
+SwapCached:            0 kB
+Active:           803612 kB
+Inactive:         563788 kB
+Active(anon):     319696 kB
+Inactive(anon):        0 kB
+Active(file):     483916 kB
+Inactive(file):   563788 kB
+Unevictable:       27316 kB
+Mlocked:           27316 kB
+SwapTotal:       2097148 kB
+SwapFree:        2097148 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:                24 kB
+Writeback:             0 kB
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ MemTotal:       11247912 kB
+MemFree:         9623240 kB
+MemAvailable:   10472416 kB
+Buffers:           62912 kB
+Cached:          1024956 kB
+SwapCached:            0 kB
+Active:           803612 kB
+Inactive:         563788 kB
+Active(anon):     319696 kB
+Inactive(anon):        0 kB
+Active(file):     483916 kB
+Inactive(file):   563788 kB
+Unevictable:       27316 kB
+Mlocked:           27316 kB
+SwapTotal:       2097148 kB
+SwapFree:        2097148 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:                24 kB
+Writeback:             0 kB
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ MemTotal:       11247912 kB
+MemFree:         9623240 kB
+MemAvailable:   10472416 kB
+Buffers:           62912 kB
+Cached:          1024956 kB
+SwapCached:            0 kB
+Active:           803612 kB
+Inactive:         563788 kB
+Active(anon):     319696 kB
+Inactive(anon):        0 kB
+Active(file):     483916 kB
+Inactive(file):   563788 kB
+Unevictable:       27316 kB
+Mlocked:           27316 kB
+SwapTotal:       2097148 kB
+SwapFree:        2097148 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:                24 kB
+Writeback:             0 kB
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ cccaaattt   ///ppprrroooccc   [K[K[K///ssswwwaaapppsss
+[?2004l
+[?2004l
+[?2004lFilename				Type		Size		Used		Priority
+/swapfile                               file		2097148		0		-2
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ Filename				Type		Size		Used		Priority
+/swapfile                               file		2097148		0		-2
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ Filename				Type		Size		Used		Priority
+/swapfile                               file		2097148		0		-2
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sssyyysssccctttlll   vvvmmm...ssswwwaaappppppiiinnneeessssss   vvvmmm...vvvfffsss___cccaaaccchhheee___ppprrreeessssssuuurrreee   fffsss...fffiiillleee---mmmaaaxxx   222>>>///dddeeevvv///nnnuuullllll
+[?2004l
+[?2004l
+[?2004lvm.swappiness = 10
+vm.vfs_cache_pressure = 100
+fs.file-max = 9223372036854775807
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ vm.swappiness = 10
+vm.vfs_cache_pressure = 100
+fs.file-max = 9223372036854775807
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ vm.swappiness = 10
+vm.vfs_cache_pressure = 100
+fs.file-max = 9223372036854775807
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ uuullliiimmmiiittt   ...[K[K[K---nnn
+[?2004l1024
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 
+[?2004l1024
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 
+[?2004l1024
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ ssswwwaaapppooonnn   ------ssshhhooowww
+
+[?2004l
+[?2004l[?2004lNAME      TYPE SIZE USED PRIO
+/swapfile file   2G   0B   -2
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ NAME      TYPE SIZE USED PRIO
+/swapfile file   2G   0B   -2
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ NAME      TYPE SIZE USED PRIO
+/swapfile file   2G   0B   -2
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sssuuu[K[K[Kyyysssccctttlll   vvvmmm...ssswwwaaappppppiiinnneeessssss===111000
+[?2004l
+[?2004l
+[?2004lsysctl: permission denied on key "vm.swappiness", ignoring
+vm.swappiness = 10
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sysctl: permission denied on key "vm.swappiness", ignoring
+vm.swappiness = 10
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sysctl: permission denied on key "vm.swappiness", ignoring
+vm.swappiness = 10
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sysctl vm.swappiness=10sysctl vm.swappiness=10sysctl vm.swappiness=10-vm.swappiness=10-vm.swappiness=10-vm.swappiness=10xvm.swappiness=10xvm.swappiness=10xvm.swappiness=10 vm.swappiness=10 vm.swappiness=10 vm.swappiness=10[1Pvm.swappiness=10[1Pvm.swappiness=10[1Pvm.swappiness=10[1Pvm.swappiness=10[1Pvm.swappiness=10[1Pvm.swappiness=10wvm.swappiness=10wvm.swappiness=10wvm.swappiness=10 vm.swappiness=10 vm.swappiness=10 vm.swappiness=10
+[?2004l
+[?2004l
+[?2004lsysctl: permission denied on key "vm.swappiness", ignoring
+vm.swappiness = 10
+sysctl: permission denied on key "vm.swappiness", ignoring
+vm.swappiness = 10sysctl: permission denied on key "vm.swappiness", ignoring
+vm.swappiness = 10
+
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sysctl -w vm.swappiness=10sysctl -w vm.swappiness=10sysctl -w vm.swappiness=10[C[1@s[C[1@s[C[1@s[1@u[1@u[1@u[1@d[1@d[1@d[1@o[1@o[1@o[1@ [1@ [1@ 
+[?2004l
+[?2004l
+[?2004lvm.swappiness = 10
+vm.swappiness = 10
+vm.swappiness = 10
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ eeeccchhhooo   """vvv,,,[K[K[Kmmm...ssswwwaaappppppiiinnneeessssss===111000!!![K[K[K"""   |||   sssuuudddooo   ttteeeeee   ///eeetttccc///sssyyysssccctttlll...ddd///999999---eeerrrppp...cccooonnnfff
+[?2004l
+[?2004l
+[?2004lvm.swappiness=10
+vm.swappiness=10
+vm.swappiness=10
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sssuuudddooo   ddd[K[K[Ksssyyysssccctttlll   ------sssyyysssttteeemmm   |||   tttaaaiiilll   ---nnn   222000
+[?2004l
+[?2004l
+[?2004l* Applying /etc/sysctl.d/99-sysctl.conf ...
+* Applying /etc/sysctl.conf ...
+kernel.apparmor_restrict_unprivileged_userns = 1
+net.core.default_qdisc = fq_codel
+kernel.printk = 4 4 1 7
+net.ipv6.conf.all.use_tempaddr = 2
+net.ipv6.conf.default.use_tempaddr = 2
+kernel.kptr_restrict = 1
+kernel.sysrq = 176
+vm.max_map_count = 1048576
+net.ipv4.conf.default.rp_filter = 2
+net.ipv4.conf.all.rp_filter = 2
+kernel.yama.ptrace_scope = 1
+vm.mmap_min_addr = 65536
+kernel.pid_max = 4194304
+vm.swappiness = 10
+fs.protected_fifos = 1
+fs.protected_hardlinks = 1
+fs.protected_regular = 2
+fs.protected_symlinks = 1
+* Applying /etc/sysctl.d/99-sysctl.conf ...
+* Applying /etc/sysctl.conf ...
+kernel.apparmor_restrict_unprivileged_userns = 1
+net.core.default_qdisc = fq_codel
+kernel.printk = 4 4 1 7
+net.ipv6.conf.all.use_tempaddr = 2
+net.ipv6.conf.default.use_tempaddr = 2
+kernel.kptr_restrict = 1
+kernel.sysrq = 176
+vm.max_map_count = 1048576
+net.ipv4.conf.default.rp_filter = 2
+net.ipv4.conf.all.rp_filter = 2
+kernel.yama.ptrace_scope = 1
+vm.mmap_min_addr = 65536
+kernel.pid_max = 4194304
+vm.swappiness = 10
+fs.protected_fifos = 1
+fs.protected_hardlinks = 1
+fs.protected_regular = 2
+fs.protected_symlinks = 1
+* Applying /etc/sysctl.d/99-sysctl.conf ...
+* Applying /etc/sysctl.conf ...
+kernel.apparmor_restrict_unprivileged_userns = 1
+net.core.default_qdisc = fq_codel
+kernel.printk = 4 4 1 7
+net.ipv6.conf.all.use_tempaddr = 2
+net.ipv6.conf.default.use_tempaddr = 2
+kernel.kptr_restrict = 1
+kernel.sysrq = 176
+vm.max_map_count = 1048576
+net.ipv4.conf.default.rp_filter = 2
+net.ipv4.conf.all.rp_filter = 2
+kernel.yama.ptrace_scope = 1
+vm.mmap_min_addr = 65536
+kernel.pid_max = 4194304
+vm.swappiness = 10
+fs.protected_fifos = 1
+fs.protected_hardlinks = 1
+fs.protected_regular = 2
+fs.protected_symlinks = 1
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ dddfff   ---hhh
+[?2004l
+[?2004l
+[?2004lFilesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/sda2        98G  8.9G   84G  10% /
+tmpfs           5.4G     0  5.4G   0% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+tmpfs           1.1G   12K  1.1G   1% /run/user/1000
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/sda2        98G  8.9G   84G  10% /
+tmpfs           5.4G     0  5.4G   0% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+tmpfs           1.1G   12K  1.1G   1% /run/user/1000
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/sda2        98G  8.9G   84G  10% /
+tmpfs           5.4G     0  5.4G   0% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+tmpfs           1.1G   12K  1.1G   1% /run/user/1000
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sssuuudddooo   jjjooouuurrrnnnaaalllccctttlll   ------dddiiissskkk---uuusssaaagggeee
+[?2004l
+[?2004l
+[?2004lArchived and active journals take up 186.1M in the file system.
+Archived and active journals take up 186.1M in the file system.
+Archived and active journals take up 186.1M in the file system.
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sssuuudddooo   dddccckkkeeerrr   sssyyysssttteeemmm   dddfff[C[C[C[1@o[1@o[1@o
+[?2004l
+[?2004l
+[?2004lTYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          4         3         3.544GB   3.507GB (98%)
+Containers      5         2         1.077MB   12.29kB (1%)
+Local Volumes   3         3         235.7MB   0B (0%)
+Build Cache     0         0         0B        0B
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          4         3         3.544GB   3.507GB (98%)
+Containers      5         2         1.077MB   12.29kB (1%)
+Local Volumes   3         3         235.7MB   0B (0%)
+Build Cache     0         0         0B        0B
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          4         3         3.544GB   3.507GB (98%)
+Containers      5         2         1.077MB   12.29kB (1%)
+Local Volumes   3         3         235.7MB   0B (0%)
+Build Cache     0         0         0B        0B
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sssuuudddooo   iiimmmaaagggeeeppprrruuunnneee   [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Keee   ppprrruuunnneee   ---fff
+[?2004l
+[?2004l
+[?2004lsudo: image: command not found
+[?2004hsudo: image: command not found
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ ]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo: image: command not found
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sudo image prune -fsudo image prune -fsudo image prune -f[1@d[1@d[1@d[1@c[1@c[1@c[1@k[1@k[1@k[1@e[1@e[1@e[1P[1P[1P[1P[1P[1P[1P[1P[1P[1@o[1@o[1@o[1@c[1@c[1@c[1@k[1@k[1@k[1@e[1@e[1@e[1@r[1@r[1@r[1@ [1@ [1@ 
+[?2004l
+[?2004l
+[?2004lTotal reclaimed space: 0B
+Total reclaimed space: 0B
+Total reclaimed space: 0B
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ fffrrreeeeee   ---hhh
+[?2004l
+[?2004l
+[?2004l               total        used        free      shared  buff/cache   available               total        used        free      shared  buff/cache   available               total        used        free      shared  buff/cache   available
+Mem:            10Gi       778Mi       9.2Gi        30Mi       1.1Gi         9Gi
+Swap:          2.0Gi          0B       2.0Gi
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 
+Mem:            10Gi       778Mi       9.2Gi        30Mi       1.1Gi         9Gi
+Swap:          2.0Gi          0B       2.0Gi
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ 
+Mem:            10Gi       778Mi       9.2Gi        30Mi       1.1Gi         9Gi
+Swap:          2.0Gi          0B       2.0Gi
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ ssswwwaaapppooonnn   ------ssshhhooowww
+
+
+[?2004l[?2004l[?2004lNAME      TYPE SIZE USED PRIO
+/swapfile file   2G   0B   -2
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ NAME      TYPE SIZE USED PRIO
+/swapfile file   2G   0B   -2
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ NAME      TYPE SIZE USED PRIO
+/swapfile file   2G   0B   -2
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ cccaaattt   ///ppprrroooccc///www[K[K[Kssswwwaaapppsss
+[?2004l
+[?2004l
+[?2004lFilename				Type		Size		Used		Priority
+/swapfile                               file		2097148		0		-2
+Filename				Type		Size		Used		Priority
+/swapfile                               file		2097148		0		-2
+Filename				Type		Size		Used		Priority
+/swapfile                               file		2097148		0		-2
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sssuuudddooo   fffaaallllllooocccaaattteee   ---lll   222GGG   ///ssswwwaaapppfffiiillleee
+[?2004l
+[?2004l
+[?2004lfallocate: fallocate failed: Text file busy
+fallocate: fallocate failed: Text file busy
+fallocate: fallocate failed: Text file busy
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sssuuudddooo   ccchhhmmmoooddd   666000000   ///ssswwwaaapppfffiiillleee
+[?2004l
+[?2004l
+[?2004l[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sssuuudddooo   mmmkkkssswwwaaappp   ///ssswwwpppfffiiillleeeapfileapfileapfile
+[?2004l
+[?2004l
+[?2004lmkswap: error: /swapfile is mounted; will not make swapspace
+mkswap: error: /swapfile is mounted; will not make swapspace
+mkswap: error: /swapfile is mounted; will not make swapspace
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ sssuuudddooo   ssswwwaaapppooonnn   ///ssswwwaaafffiiilll[K[K[K[K[K[K[K[K[Kpppfffiiillleee
+[?2004l
+[?2004l
+[?2004lswapon: /swapfile: swapon failed: Device or resource busy
+swapon: /swapfile: swapon failed: Device or resource busy
+swapon: /swapfile: swapon failed: Device or resource busy
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ eeeccchhhooo   '''///ssswwwaaapppfffiiillleee   nnnoooeee   ssswwwaaappp   ssswww   000   000'''   |||   sssuuudddooo   ttteeeeee   ---aaa   ///eeetttccc///fffssstttaaabbb
+[?2004l
+[?2004l
+[?2004l/swapfile noe swap sw 0 0/swapfile noe swap sw 0 0/swapfile noe swap sw 0 0
+
+
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ mmmuuunnnttt[K[K[K[K[K[K[K[K[Kooouuunnnttt   |||cccooollluuummmnnn   ---ttt   |||   hhheeeaaaddd   ---nnn   333000
+[?2004l
+[?2004l
+[?2004lsysfs                                  on  /sys                                                                                               type  sysfs        (rw,nosuid,nodev,noexec,relatime)
+proc                                   on  /proc                                                                                              type  proc         (rw,nosuid,nodev,noexec,relatime)
+udev                                   on  /dev                                                                                               type  devtmpfs     (rw,nosuid,relatime,size=5583060k,nr_inodes=1395765,mode=755,inode64)
+devpts                                 on  /dev/pts                                                                                           type  devpts       (rw,nosuid,noexec,relatime,gid=5,mode=620,ptmxmode=000)
+tmpfs                                  on  /run                                                                                               type  tmpfs        (rw,nosuid,nodev,noexec,relatime,size=1124792k,mode=755,inode64)
+/dev/sda2                              on  /                                                                                                  type  ext4         (rw,relatime)
+securityfs                             on  /sys/kernel/security                                                                               type  securityfs   (rw,nosuid,nodev,noexec,relatime)
+tmpfs                                  on  /dev/shm                                                                                           type  tmpfs        (rw,nosuid,nodev,inode64)
+tmpfs                                  on  /run/lock                                                                                          type  tmpfs        (rw,nosuid,nodev,noexec,relatime,size=5120k,inode64)
+cgroup2                                on  /sys/fs/cgroup                                                                                     type  cgroup2      (rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot)
+pstore                                 on  /sys/fs/pstore                                                                                     type  pstore       (rw,nosuid,nodev,noexec,relatime)
+bpf                                    on  /sys/fs/bpf                                                                                        type  bpf          (rw,nosuid,nodev,noexec,relatime,mode=700)
+systemd-1                              on  /proc/sys/fs/binfmt_misc                                                                           type  autofs       (rw,relatime,fd=32,pgrp=1,timeout=0,minproto=5,maxproto=5,direct,pipe_ino=2851)
+debugfs                                on  /sys/kernel/debug                                                                                  type  debugfs      (rw,nosuid,nodev,noexec,relatime)
+tracefs                                on  /sys/kernel/tracing                                                                                type  tracefs      (rw,nosuid,nodev,noexec,relatime)
+hugetlbfs                              on  /dev/hugepages                                                                                     type  hugetlbfs    (rw,nosuid,nodev,relatime,pagesize=2M)
+mqueue                                 on  /dev/mqueue                                                                                        type  mqueue       (rw,nosuid,nodev,noexec,relatime)
+configfs                               on  /sys/kernel/config                                                                                 type  configfs     (rw,nosuid,nodev,noexec,relatime)
+fusectl                                on  /sys/fs/fuse/connections                                                                           type  fusectl      (rw,nosuid,nodev,noexec,relatime)
+/var/lib/snapd/snaps/core22_2216.snap  on  /snap/core22/2216                                                                                  type  squashfs     (ro,nodev,relatime,errors=continue,threads=single,x-gdu.hide,x-gvfs-hide)
+/var/lib/snapd/snaps/snapd_25935.snap  on  /snap/snapd/25935                                                                                  type  squashfs     (ro,nodev,relatime,errors=continue,threads=single,x-gdu.hide,x-gvfs-hide)
+/var/lib/snapd/snaps/ngrok_340.snap    on  /snap/ngrok/340                                                                                    type  squashfs     (ro,nodev,relatime,errors=continue,threads=single,x-gdu.hide,x-gvfs-hide)
+binfmt_misc                            on  /proc/sys/fs/binfmt_misc                                                                           type  binfmt_misc  (rw,nosuid,nodev,noexec,relatime)
+overlay                                on  /var/lib/docker/rootfs/overlayfs/1cad559a658d3b831036c7a1a2c5d9363893f52059904ada1d5097d0fa70186b  type  overlay      (rw,relatime,lowerdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/30/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/27/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/26/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/25/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/24/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/23/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/22/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/21/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/15/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/8/fs,upperdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/31/fs,workdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/31/work,nouserxattr)
+overlay                                on  /var/lib/docker/rootfs/overlayfs/c3dfc9228d82ead0a3e96b142b3ed8b96cb802453e049b7c11311f6b15587d9f  type  overlay      (rw,relatime,lowerdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/28/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/20/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/19/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/18/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/17/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/16/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/14/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/13/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/12/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/11/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/10/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/9/fs,upperdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/29/fs,workdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/29/work,nouserxattr)
+nsfs                                   on  /run/docker/netns/3a89c608760e                                                                     type  nsfs         (rw)
+nsfs                                   on  /run/docker/netns/1be0ca6e684f                                                                     type  nsfs         (rw)
+tmpfs                                  on  /run/user/1000                                                                                     type  tmpfs        (rw,nosuid,nodev,relatime,size=1124788k,nr_inodes=281197,mode=700,uid=1000,gid=1000,inode64)
+sysfs                                  on  /sys                                                                                               type  sysfs        (rw,nosuid,nodev,noexec,relatime)
+proc                                   on  /proc                                                                                              type  proc         (rw,nosuid,nodev,noexec,relatime)
+udev                                   on  /dev                                                                                               type  devtmpfs     (rw,nosuid,relatime,size=5583060k,nr_inodes=1395765,mode=755,inode64)
+devpts                                 on  /dev/pts                                                                                           type  devpts       (rw,nosuid,noexec,relatime,gid=5,mode=620,ptmxmode=000)
+tmpfs                                  on  /run                                                                                               type  tmpfs        (rw,nosuid,nodev,noexec,relatime,size=1124792k,mode=755,inode64)
+/dev/sda2                              on  /                                                                                                  type  ext4         (rw,relatime)
+securityfs                             on  /sys/kernel/security                                                                               type  securityfs   (rw,nosuid,nodev,noexec,relatime)
+tmpfs                                  on  /dev/shm                                                                                           type  tmpfs        (rw,nosuid,nodev,inode64)
+tmpfs                                  on  /run/lock                                                                                          type  tmpfs        (rw,nosuid,nodev,noexec,relatime,size=5120k,inode64)
+cgroup2                                on  /sys/fs/cgroup                                                                                     type  cgroup2      (rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot)
+pstore                                 on  /sys/fs/pstore                                                                                     type  pstore       (rw,nosuid,nodev,noexec,relatime)
+bpf                                    on  /sys/fs/bpf                                                                                        type  bpf          (rw,nosuid,nodev,noexec,relatime,mode=700)
+systemd-1                              on  /proc/sys/fs/binfmt_misc                                                                           type  autofs       (rw,relatime,fd=32,pgrp=1,timeout=0,minproto=5,maxproto=5,direct,pipe_ino=2851)
+debugfs                                on  /sys/kernel/debug                                                                                  type  debugfs      (rw,nosuid,nodev,noexec,relatime)
+tracefs                                on  /sys/kernel/tracing                                                                                type  tracefs      (rw,nosuid,nodev,noexec,relatime)
+hugetlbfs                              on  /dev/hugepages                                                                                     type  hugetlbfs    (rw,nosuid,nodev,relatime,pagesize=2M)
+mqueue                                 on  /dev/mqueue                                                                                        type  mqueue       (rw,nosuid,nodev,noexec,relatime)
+configfs                               on  /sys/kernel/config                                                                                 type  configfs     (rw,nosuid,nodev,noexec,relatime)
+fusectl                                on  /sys/fs/fuse/connections                                                                           type  fusectl      (rw,nosuid,nodev,noexec,relatime)
+/var/lib/snapd/snaps/core22_2216.snap  on  /snap/core22/2216                                                                                  type  squashfs     (ro,nodev,relatime,errors=continue,threads=single,x-gdu.hide,x-gvfs-hide)
+/var/lib/snapd/snaps/snapd_25935.snap  on  /snap/snapd/25935                                                                                  type  squashfs     (ro,nodev,relatime,errors=continue,threads=single,x-gdu.hide,x-gvfs-hide)
+/var/lib/snapd/snaps/ngrok_340.snap    on  /snap/ngrok/340                                                                                    type  squashfs     (ro,nodev,relatime,errors=continue,threads=single,x-gdu.hide,x-gvfs-hide)
+binfmt_misc                            on  /proc/sys/fs/binfmt_misc                                                                           type  binfmt_misc  (rw,nosuid,nodev,noexec,relatime)
+overlay                                on  /var/lib/docker/rootfs/overlayfs/1cad559a658d3b831036c7a1a2c5d9363893f52059904ada1d5097d0fa70186b  type  overlay      (rw,relatime,lowerdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/30/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/27/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/26/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/25/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/24/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/23/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/22/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/21/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/15/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/8/fs,upperdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/31/fs,workdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/31/work,nouserxattr)
+overlay                                on  /var/lib/docker/rootfs/overlayfs/c3dfc9228d82ead0a3e96b142b3ed8b96cb802453e049b7c11311f6b15587d9f  type  overlay      (rw,relatime,lowerdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/28/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/20/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/19/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/18/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/17/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/16/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/14/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/13/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/12/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/11/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/10/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/9/fs,upperdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/29/fs,workdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/29/work,nouserxattr)
+nsfs                                   on  /run/docker/netns/3a89c608760e                                                                     type  nsfs         (rw)
+nsfs                                   on  /run/docker/netns/1be0ca6e684f                                                                     type  nsfs         (rw)
+tmpfs                                  on  /run/user/1000                                                                                     type  tmpfs        (rw,nosuid,nodev,relatime,size=1124788k,nr_inodes=281197,mode=700,uid=1000,gid=1000,inode64)
+sysfs                                  on  /sys                                                                                               type  sysfs        (rw,nosuid,nodev,noexec,relatime)
+proc                                   on  /proc                                                                                              type  proc         (rw,nosuid,nodev,noexec,relatime)
+udev                                   on  /dev                                                                                               type  devtmpfs     (rw,nosuid,relatime,size=5583060k,nr_inodes=1395765,mode=755,inode64)
+devpts                                 on  /dev/pts                                                                                           type  devpts       (rw,nosuid,noexec,relatime,gid=5,mode=620,ptmxmode=000)
+tmpfs                                  on  /run                                                                                               type  tmpfs        (rw,nosuid,nodev,noexec,relatime,size=1124792k,mode=755,inode64)
+/dev/sda2                              on  /                                                                                                  type  ext4         (rw,relatime)
+securityfs                             on  /sys/kernel/security                                                                               type  securityfs   (rw,nosuid,nodev,noexec,relatime)
+tmpfs                                  on  /dev/shm                                                                                           type  tmpfs        (rw,nosuid,nodev,inode64)
+tmpfs                                  on  /run/lock                                                                                          type  tmpfs        (rw,nosuid,nodev,noexec,relatime,size=5120k,inode64)
+cgroup2                                on  /sys/fs/cgroup                                                                                     type  cgroup2      (rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot)
+pstore                                 on  /sys/fs/pstore                                                                                     type  pstore       (rw,nosuid,nodev,noexec,relatime)
+bpf                                    on  /sys/fs/bpf                                                                                        type  bpf          (rw,nosuid,nodev,noexec,relatime,mode=700)
+systemd-1                              on  /proc/sys/fs/binfmt_misc                                                                           type  autofs       (rw,relatime,fd=32,pgrp=1,timeout=0,minproto=5,maxproto=5,direct,pipe_ino=2851)
+debugfs                                on  /sys/kernel/debug                                                                                  type  debugfs      (rw,nosuid,nodev,noexec,relatime)
+tracefs                                on  /sys/kernel/tracing                                                                                type  tracefs      (rw,nosuid,nodev,noexec,relatime)
+hugetlbfs                              on  /dev/hugepages                                                                                     type  hugetlbfs    (rw,nosuid,nodev,relatime,pagesize=2M)
+mqueue                                 on  /dev/mqueue                                                                                        type  mqueue       (rw,nosuid,nodev,noexec,relatime)
+configfs                               on  /sys/kernel/config                                                                                 type  configfs     (rw,nosuid,nodev,noexec,relatime)
+fusectl                                on  /sys/fs/fuse/connections                                                                           type  fusectl      (rw,nosuid,nodev,noexec,relatime)
+/var/lib/snapd/snaps/core22_2216.snap  on  /snap/core22/2216                                                                                  type  squashfs     (ro,nodev,relatime,errors=continue,threads=single,x-gdu.hide,x-gvfs-hide)
+/var/lib/snapd/snaps/snapd_25935.snap  on  /snap/snapd/25935                                                                                  type  squashfs     (ro,nodev,relatime,errors=continue,threads=single,x-gdu.hide,x-gvfs-hide)
+/var/lib/snapd/snaps/ngrok_340.snap    on  /snap/ngrok/340                                                                                    type  squashfs     (ro,nodev,relatime,errors=continue,threads=single,x-gdu.hide,x-gvfs-hide)
+binfmt_misc                            on  /proc/sys/fs/binfmt_misc                                                                           type  binfmt_misc  (rw,nosuid,nodev,noexec,relatime)
+overlay                                on  /var/lib/docker/rootfs/overlayfs/1cad559a658d3b831036c7a1a2c5d9363893f52059904ada1d5097d0fa70186b  type  overlay      (rw,relatime,lowerdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/30/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/27/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/26/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/25/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/24/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/23/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/22/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/21/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/15/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/8/fs,upperdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/31/fs,workdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/31/work,nouserxattr)
+overlay                                on  /var/lib/docker/rootfs/overlayfs/c3dfc9228d82ead0a3e96b142b3ed8b96cb802453e049b7c11311f6b15587d9f  type  overlay      (rw,relatime,lowerdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/28/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/20/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/19/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/18/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/17/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/16/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/14/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/13/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/12/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/11/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/10/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/9/fs,upperdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/29/fs,workdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/29/work,nouserxattr)
+nsfs                                   on  /run/docker/netns/3a89c608760e                                                                     type  nsfs         (rw)
+nsfs                                   on  /run/docker/netns/1be0ca6e684f                                                                     type  nsfs         (rw)
+tmpfs                                  on  /run/user/1000                                                                                     type  tmpfs        (rw,nosuid,nodev,relatime,size=1124788k,nr_inodes=281197,mode=700,uid=1000,gid=1000,inode64)
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ nnnaaannn   llloooggg...xxxttt[K[K[K[K[K[Ktttxxxttto log.txto log.txto log.txt
+[?2004l
+[?2004l
+[?2004l[?2004h[?1049h[22;0;0t[1;30r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[?2004h[?1049h[22;0;0t[1;30r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[?2004h[?1049h[22;0;0t[1;30r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[28;46H(B[0;7m[ New File ](B[m[39;49m(B[m[H[2J[28;46H(B[0;7m[ New File ](B[m[39;49m(B[m[H[2J[28;46H(B[0;7m[ New File ](B[m[H(B[0;7m  GNU nano 7.2                                    log.txt                                              [1;102H(B[m[29d(B[0;7m^G(B[m Help[15G(B[0;7m^O(B[m Write Out  (B[0;7m^W(B[m Where Is   (B[0;7m^K(B[m Cut[29;57H(B[0;7m^T(B[m Execute    (B[0;7m^C(B[m Location   (B[0;7mM-U(B[m Undo[30d(B[0;7m^X(B[m Exit[15G(B[0;7m^R(B[m Read File  (B[0;7m^\(B[m Replace    (B[0;7m^U(B[m Paste[57G(B[0;7m^J(B[m Justify    (B[0;7m^/(B[m Go To Line (B[0;7mM-E(B[m Redo[2d[?12l[?25h[H(B[0;7m  GNU nano 7.2                                    log.txt                                              [1;102H(B[m[29d(B[0;7m^G(B[m Help[15G(B[0;7m^O(B[m Write Out  (B[0;7m^W(B[m Where Is   (B[0;7m^K(B[m Cut[29;57H(B[0;7m^T(B[m Execute    (B[0;7m^C(B[m Location   (B[0;7mM-U(B[m Undo[30d(B[0;7m^X(B[m Exit[15G(B[0;7m^R(B[m Read File  (B[0;7m^\(B[m Replace    (B[0;7m^U(B[m Paste[57G(B[0;7m^J(B[m Justify    (B[0;7m^/(B[m Go To Line (B[0;7mM-E(B[m Redo[2d[?12l[?25h[H(B[0;7m  GNU nano 7.2                                    log.txt                                              [1;102H(B[m[29d(B[0;7m^G(B[m Help[15G(B[0;7m^O(B[m Write Out  (B[0;7m^W(B[m Where Is   (B[0;7m^K(B[m Cut[29;57H(B[0;7m^T(B[m Execute    (B[0;7m^C(B[m Location   (B[0;7mM-U(B[m Undo[30d(B[0;7m^X(B[m Exit[15G(B[0;7m^R(B[m Read File  (B[0;7m^\(B[m Replace    (B[0;7m^U(B[m Paste[57G(B[0;7m^J(B[m Justify    (B[0;7m^/(B[m Go To Line (B[0;7mM-E(B[m Redo[2d[?12l[?25h[?25l[1;59H(B[0;7m*[102G[?25l[1;59H(B[0;7m*[102G[?25l[1;59H(B[0;7m*[102G(B[m[?12l[?25h[2de(B[m[?12l[?25h[2de(B[m[?12l[?25h[2de[?25l[?12l[?25hj[?25l[?12l[?25hj[?25l[?12l[?25hj[?25l[?12l[?25he[?25l[?12l[?25he[?25l[?12l[?25he[?25l[?12l[?25hm[?25l[?12l[?25hm[?25l[?12l[?25hm[?25l[?12l[?25hp[?25l[?12l[?25hp[?25l[?12l[?25hp[?25l[?12l[?25hl[?25l[?12l[?25hl[?25l[?12l[?25hl[?25l[?12l[?25ho[?25l[?12l[?25ho[?25l[?12l[?25ho[?25l[3d[?12l[?25h[?25l[3d[?12l[?25h[?25l[3d[?12l[?25h[?25l[?12l[?25h$[?25l[?12l[?25h$[?25l[?12l[?25h$[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h%[?25l[?12l[?25h%[?25l[?12l[?25h%[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25hx[?25l[?12l[?25hx[?25l[?12l[?25hx[?25l[4d[?12l[?25h[?25l[4d[?12l[?25h[?25l[4d[?12l[?25h[?25l[Ax[?12l[?25h[?25l[Ax[?12l[?25h[?25l[Ax[?12l[?25h[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h¬[?25l[?12l[?25h¬[?25l[?12l[?25h¬[?25l[28d[K[?12l[?25h[3;2H¬[?25l[28d[K[?12l[?25h[3;2H¬[?25l[28d[K[?12l[?25h[3;2H¬[?25l[?12l[?25h¬[?25l[?12l[?25h¬[?25l[?12l[?25h¬[?25l[?12l[?25h¬[?25l[?12l[?25h¬[?25l[?12l[?25h¬[?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[2;8H[?12l[?25h[?25l[2;8H[?12l[?25h[?25l[2;8H[?12l[?25h[?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25he[?25l[?12l[?25he[?25l[?12l[?25he[?25l[?12l[?25hm[?25l[?12l[?25hm[?25l[?12l[?25hm[?25l[?12l[?25hp[?25l[?12l[?25hp[?25l[?12l[?25hp[?25l[?12l[?25hl[?25l[?12l[?25hl[?25l[?12l[?25hl[?25l[?12l[?25ho[?25l[?12l[?25ho[?25l[?12l[?25ho[?25l[28;25H(B[0;7m[ line  1/2 (50%), col  8/ 8 (100%), char  7/8 (87%) ](B[m[?12l[?25h[2;8H[?25l[28;25H(B[0;7m[ line  1/2 (50%), col  8/ 8 (100%), char  7/8 (87%) ](B[m[?12l[?25h[2;8H[?25l[28;25H(B[0;7m[ line  1/2 (50%), col  8/ 8 (100%), char  7/8 (87%) ](B[m[?12l[?25h[2;8H[?25l[3d[?12l[?25h[?25l[3d[?12l[?25h[?25l[3d[?12l[?25h[?25l[28;33H(B[0;7m2/3 (66[28;49H1/ 1[28;68H8/9 (88%) ](B[m[?12l[?25h[3d[?25l[28;33H(B[0;7m2/3 (66[28;49H1/ 1[28;68H8/9 (88%) ](B[m[?12l[?25h[3d[?25l[28;33H(B[0;7m2/3 (66[28;49H1/ 1[28;68H8/9 (88%) ](B[m[?12l[?25h[3d[?25l[4d[?12l[?25h[?25l[4d[?12l[?25h[?25l[4d[?12l[?25h[?25l[5d[?12l[?25h[?25l[5d[?12l[?25h[?25l[5d[?12l[?25h[?25l[A[?12l[?25h[?25l[A[?12l[?25h[?25l[A[?12l[?25h[?25l[A[?12l[?25h[?25l[A[?12l[?25h[?25l[A[?12l[?25h[?25l[?12l[?25h/[?25l[?12l[?25h/[?25l[?12l[?25h/[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[A[?25l[?12l[?25h[A[?25l[?12l[?25h[A[?25l7[2;27r8M[1;30r[3;1H[?12l[?25h[?25l7[2;27r8M[1;30r[3;1H[?12l[?25h[?25l7[2;27r8M[1;30r[3;1H[?12l[?25h[?25l[2;27r[27;1H
+[1;30r[2;1H[?12l[?25h[?25l[2;27r[27;1H
+[1;30r[2;1H[?12l[?25h[?25l[2;27r[27;1H
+[1;30r[2;1H[?12l[?25h[?25l[?12l[?25hXejemploX[?25l[?12l[?25hXejemploX[?25l[?12l[?25hXejemploX[?25l[?12l[?25h[1P[?25l[?12l[?25h[1P[?25l[?12l[?25h[1P[?25l[?12l[?25he[?25l[?12l[?25he[?25l[?12l[?25he[?25l[?12l[?25hj[?25l[?12l[?25hj[?25l[?12l[?25hj[?25l[?12l[?25he[?25l[?12l[?25he[?25l[?12l[?25he[?25l[?12l[?25hm[?25l[?12l[?25hm[?25l[?12l[?25hm[?25l[?12l[?25hp[?25l[?12l[?25hp[?25l[?12l[?25hp[?25l[?12l[?25hl[?25l[?12l[?25hl[?25l[?12l[?25hl[?25l[?12l[?25ho[?25l[?12l[?25ho[?25l[?12l[?25ho[?25l[28d[K[?12l[?25h[2;8Hª[?25l[28d[K[?12l[?25h[2;8Hª[?25l[28d[K[?12l[?25h[2;8Hª[?25l[?12l[?25h [?25l[?12l[?25h [?25l[?12l[?25h [?25l[3d[?12l[?25h[?25l[3d[?12l[?25h[?25l[3d[?12l[?25h[?25l[?12l[?25h![?25l[?12l[?25h![?25l[?12l[?25h![?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h"[?25l[?12l[?25h"[?25l[?12l[?25h"[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h·[?25l[?12l[?25h·[?25l[?12l[?25h·[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h$[?25l[?12l[?25h$[?25l[?12l[?25h$[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h%[?25l[?12l[?25h%[?25l[?12l[?25h%[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h&[?25l[?12l[?25h&[?25l[?12l[?25h&[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h/[?25l[?12l[?25h/[?25l[?12l[?25h/[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h([?25l[?12l[?25h([?25l[?12l[?25h([?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h)[?25l[?12l[?25h)[?25l[?12l[?25h)[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25hx[?25l[?12l[?25hx[?25l[?12l[?25hx[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[?12l[?25h[K[?25l[28d(B[0;7mSave modified buffer?                                                                                  [29;1H Y(B[m Yes[K[30d(B[0;7m N(B[m No  [15G  (B[0;7m^C(B[m Cancel[K[28;23H[?12l[?25h[?25l[28d(B[0;7mSave modified buffer?                                                                                  [29;1H Y(B[m Yes[K[30d(B[0;7m N(B[m No  [15G  (B[0;7m^C(B[m Cancel[K[28;23H[?12l[?25h[?25l[28d(B[0;7mSave modified buffer?                                                                                  [29;1H Y(B[m Yes[K[30d(B[0;7m N(B[m No  [15G  (B[0;7m^C(B[m Cancel[K[28;23H[?12l[?25h[?25l[29d(B[0;7m^G(B[m Help[29;26H(B[0;7mM-D(B[m DOS Format[29;51H(B[0;7mM-A(B[m Append[29;76H(B[0;7mM-B(B[m Backup File[30d(B[0;7m^C(B[m Cancel[17G         (B[0;7mM-M(B[m Mac Format[30;51H(B[0;7mM-P(B[m Prepend[30;76H(B[0;7m^T(B[m Browse[28d(B[0;7mFile Name to Write: log.txt(B[m[?12l[?25h[?25l[29d(B[0;7m^G(B[m Help[29;26H(B[0;7mM-D(B[m DOS Format[29;51H(B[0;7mM-A(B[m Append[29;76H(B[0;7mM-B(B[m Backup File[30d(B[0;7m^C(B[m Cancel[17G         (B[0;7mM-M(B[m Mac Format[30;51H(B[0;7mM-P(B[m Prepend[30;76H(B[0;7m^T(B[m Browse[28d(B[0;7mFile Name to Write: log.txt(B[m[?12l[?25h[?25l[29d(B[0;7m^G(B[m Help[29;26H(B[0;7mM-D(B[m DOS Format[29;51H(B[0;7mM-A(B[m Append[29;76H(B[0;7mM-B(B[m Backup File[30d(B[0;7m^C(B[m Cancel[17G         (B[0;7mM-M(B[m Mac Format[30;51H(B[0;7mM-P(B[m Prepend[30;76H(B[0;7m^T(B[m Browse[28d(B[0;7mFile Name to Write: log.txt(B[m[?12l[?25h[?25l[28;44H[1K (B[0;7m[ Writing... ](B[m[K[?25l[28;44H[1K (B[0;7m[ Writing... ](B[m[K[?25l[28;44H[1K (B[0;7m[ Writing... ](B[m[K[1;59H(B[0;7m [102G(B[m[28;44H(B[0;7m[ Wrote 3 lines ](B[m[J[30d[?12l[?25h[30;1H[?1049l[23;0;0t[?1l>[?2004l[1;59H(B[0;7m [102G(B[m[28;44H(B[0;7m[ Wrote 3 lines ](B[m[J[30d[?12l[?25h[30;1H[?1049l[23;0;0t[?1l>[?2004l[1;59H(B[0;7m [102G(B[m[28;44H(B[0;7m[ Wrote 3 lines ](B[m[J[30d[?12l[?25h[30;1H[?1049l[23;0;0t[?1l>[?2004l[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ cccllleeeaaarrr
+[?2004l
+[?2004l
+[?2004l[H[2J[3J[H[2J[3J[H[2J[3J[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ lllsss   
+[?2004l
+[?2004l
+[?2004l[0m[01;34mevidencias_e1[0m  get-docker.sh  log.txt  [01;34modoo18[0m  script.sh.save  [01;34msnap[0m  test-docker.sh
+[0m[01;34mevidencias_e1[0m  get-docker.sh  log.txt  [01;34modoo18[0m  script.sh.save  [01;34msnap[0m  test-docker.sh
+[0m[01;34mevidencias_e1[0m  get-docker.sh  log.txt  [01;34modoo18[0m  script.sh.save  [01;34msnap[0m  test-docker.sh
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ [?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ cccddd   eeevvviiidddeeennnccciiiaaasss___eee111
+[?2004l[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ 
+[?2004l[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ 
+[?2004l[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ lllsss
+[?2004l
+[?2004l
+[?2004le1_evidencias.txte1_evidencias.txte1_evidencias.txt
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ 
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ 
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ pppwwwddd
+[?2004l/home/bor/evidencias_e1
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ 
+[?2004l/home/bor/evidencias_e1
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ 
+[?2004l/home/bor/evidencias_e1
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ iiippp   aaa
+[?2004l
+[?2004l
+[?2004l1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 10001: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 10001: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 08:00:27:9d:00:04 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.1.109/24 metric 100 brd 192.168.1.255 scope global dynamic enp0s3
+       valid_lft 29568sec preferred_lft 29568sec
+    inet6 fe80::a00:27ff:fe9d:4/64 scope link 
+       valid_lft forever preferred_lft forever
+3: br-3ae944a7f8ca: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default 
+    link/ether de:2c:9e:1a:7a:68 brd ff:ff:ff:ff:ff:ff
+    inet 172.18.0.1/16 brd 172.18.255.255 scope global br-3ae944a7f8ca
+       valid_lft forever preferred_lft forever
+    inet6 fe80::dc2c:9eff:fe1a:7a68/64 scope link 
+       valid_lft forever preferred_lft forever
+4: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default 
+    link/ether 76:cd:c6:0d:d1:3f brd ff:ff:ff:ff:ff:ff
+    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+       valid_lft forever preferred_lft forever
+5: vethde460f4@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br-3ae944a7f8ca state UP group default 
+    link/ether 26:f7:86:61:79:6a brd ff:ff:ff:ff:ff:ff link-netnsid 0
+    inet6 fe80::24f7:86ff:fe61:796a/64 scope link 
+       valid_lft forever preferred_lft forever
+6: veth7e3d3f0@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br-3ae944a7f8ca state UP group default 
+    link/ether 22:fe:ed:b4:b3:32 brd ff:ff:ff:ff:ff:ff link-netnsid 1
+    inet6 fe80::20fe:edff:feb4:b332/64 scope link 
+       valid_lft forever preferred_lft forever
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ 
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 08:00:27:9d:00:04 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.1.109/24 metric 100 brd 192.168.1.255 scope global dynamic enp0s3
+       valid_lft 29568sec preferred_lft 29568sec
+    inet6 fe80::a00:27ff:fe9d:4/64 scope link 
+       valid_lft forever preferred_lft forever
+3: br-3ae944a7f8ca: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default 
+    link/ether de:2c:9e:1a:7a:68 brd ff:ff:ff:ff:ff:ff
+    inet 172.18.0.1/16 brd 172.18.255.255 scope global br-3ae944a7f8ca
+       valid_lft forever preferred_lft forever
+    inet6 fe80::dc2c:9eff:fe1a:7a68/64 scope link 
+       valid_lft forever preferred_lft forever
+4: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default 
+    link/ether 76:cd:c6:0d:d1:3f brd ff:ff:ff:ff:ff:ff
+    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+       valid_lft forever preferred_lft forever
+5: vethde460f4@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br-3ae944a7f8ca state UP group default 
+    link/ether 26:f7:86:61:79:6a brd ff:ff:ff:ff:ff:ff link-netnsid 0
+    inet6 fe80::24f7:86ff:fe61:796a/64 scope link 
+       valid_lft forever preferred_lft forever
+6: veth7e3d3f0@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br-3ae944a7f8ca state UP group default 
+    link/ether 22:fe:ed:b4:b3:32 brd ff:ff:ff:ff:ff:ff link-netnsid 1
+    inet6 fe80::20fe:edff:feb4:b332/64 scope link 
+       valid_lft forever preferred_lft forever
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ 
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 08:00:27:9d:00:04 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.1.109/24 metric 100 brd 192.168.1.255 scope global dynamic enp0s3
+       valid_lft 29568sec preferred_lft 29568sec
+    inet6 fe80::a00:27ff:fe9d:4/64 scope link 
+       valid_lft forever preferred_lft forever
+3: br-3ae944a7f8ca: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default 
+    link/ether de:2c:9e:1a:7a:68 brd ff:ff:ff:ff:ff:ff
+    inet 172.18.0.1/16 brd 172.18.255.255 scope global br-3ae944a7f8ca
+       valid_lft forever preferred_lft forever
+    inet6 fe80::dc2c:9eff:fe1a:7a68/64 scope link 
+       valid_lft forever preferred_lft forever
+4: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default 
+    link/ether 76:cd:c6:0d:d1:3f brd ff:ff:ff:ff:ff:ff
+    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+       valid_lft forever preferred_lft forever
+5: vethde460f4@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br-3ae944a7f8ca state UP group default 
+    link/ether 26:f7:86:61:79:6a brd ff:ff:ff:ff:ff:ff link-netnsid 0
+    inet6 fe80::24f7:86ff:fe61:796a/64 scope link 
+       valid_lft forever preferred_lft forever
+6: veth7e3d3f0@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br-3ae944a7f8ca state UP group default 
+    link/ether 22:fe:ed:b4:b3:32 brd ff:ff:ff:ff:ff:ff link-netnsid 1
+    inet6 fe80::20fe:edff:feb4:b332/64 scope link 
+       valid_lft forever preferred_lft forever
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ lllsss   ---lll
+[?2004l
+[?2004l
+[?2004ltotal 168
+-rw-rw-r-- 1 bor bor 167453 Jan 27 13:03 e1_evidencias.txt
+total 168
+-rw-rw-r-- 1 bor bor 167453 Jan 27 13:03 e1_evidencias.txt
+total 168
+-rw-rw-r-- 1 bor bor 167453 Jan 27 13:03 e1_evidencias.txt
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ lllsss   ---lll
+[?2004l
+[?2004l
+[?2004ltotal 172total 172total 172
+
+
+-rw-rw-r-- 1 bor bor 168032 Jan 27 13:03 e1_evidencias.txt-rw-rw-r-- 1 bor bor 168032 Jan 27 13:03 e1_evidencias.txt-rw-rw-r-- 1 bor bor 168032 Jan 27 13:03 e1_evidencias.txt
+
+
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ lllsss   ---lll
+[?2004l
+[?2004l
+[?2004ltotal 172total 172total 172
+
+
+-rw-rw-r-- 1 bor bor 168611 Jan 27 13:03 e1_evidencias.txt-rw-rw-r-- 1 bor bor 168611 Jan 27 13:03 e1_evidencias.txt-rw-rw-r-- 1 bor bor 168611 Jan 27 13:03 e1_evidencias.txt
+
+
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ lllsss   ---lll
+[?2004l
+[?2004l
+[?2004ltotal 172total 172total 172
+-rw-rw-r-- 1 bor bor 169190 Jan 27 13:03 e1_evidencias.txt
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ 
+-rw-rw-r-- 1 bor bor 169190 Jan 27 13:03 e1_evidencias.txt
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ 
+-rw-rw-r-- 1 bor bor 169190 Jan 27 13:03 e1_evidencias.txt
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ lllsss   ---lll
+[?2004l
+[?2004l
+[?2004ltotal 172total 172total 172
+
+
+-rw-rw-r-- 1 bor bor 169769 Jan 27 13:03 e1_evidencias.txt-rw-rw-r-- 1 bor bor 169769 Jan 27 13:03 e1_evidencias.txt-rw-rw-r-- 1 bor bor 169769 Jan 27 13:03 e1_evidencias.txt
+
+
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ lllsss   ---lll
+[?2004l
+[?2004l
+[?2004ltotal 172total 172total 172
+
+
+-rw-rw-r-- 1 bor bor 170348 Jan 27 13:03 e1_evidencias.txt
+-rw-rw-r-- 1 bor bor 170348 Jan 27 13:03 e1_evidencias.txt
+-rw-rw-r-- 1 bor bor 170348 Jan 27 13:03 e1_evidencias.txt
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ lllsss   ---lll
+[?2004l
+[?2004l
+[?2004ltotal 172
+-rw-rw-r-- 1 bor bor 170927 Jan 27 13:03 e1_evidencias.txttotal 172
+-rw-rw-r-- 1 bor bor 170927 Jan 27 13:03 e1_evidencias.txttotal 172
+-rw-rw-r-- 1 bor bor 170927 Jan 27 13:03 e1_evidencias.txt
+
+
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ lllsss   ---lll
+[?2004l
+[?2004l
+[?2004ltotal 172total 172total 172
+-rw-rw-r-- 1 bor bor 171506 Jan 27 13:03 e1_evidencias.txt
+
+-rw-rw-r-- 1 bor bor 171506 Jan 27 13:03 e1_evidencias.txt
+
+-rw-rw-r-- 1 bor bor 171506 Jan 27 13:03 e1_evidencias.txt
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ cccllleeeaaarrr
+[?2004l
+[?2004l
+[?2004l[H[2J[3J[H[2J[3J[H[2J[3J[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ lllsss   ---lll
+[?2004l
+[?2004l
+[?2004ltotal 176total 176total 176
+
+
+-rw-rw-r-- 1 bor bor 172484 Jan 27 13:03 e1_evidencias.txt-rw-rw-r-- 1 bor bor 172484 Jan 27 13:03 e1_evidencias.txt-rw-rw-r-- 1 bor bor 172484 Jan 27 13:03 e1_evidencias.txt
+
+
+[?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ [?2004h]0;bor@UbuntuServer: ~/evidencias_e1[01;32mbor@UbuntuServer[00m:[01;34m~/evidencias_e1[00m$ eeexxxiiittt
+[?2004lexit
+
+[?2004lexit
+
+[?2004lexit
+^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C^C
+
+
+^C^C^C^C^C^C
+Script done on 2026-01-27 13:48:15+00:00 [COMMAND_EXIT_CODE="0"]
+Script done.
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$ Script done.
+[?2004h]0;bor@UbuntuServer: ~[01;32mbor@UbuntuServer[00m:[01;34m~[00m$                                                                                                                                                                                                                             
